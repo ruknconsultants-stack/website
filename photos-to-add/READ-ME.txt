@@ -1,0 +1,20 @@
+Adding photos to the website gallery
+
+1. Put each new photo in the folder that fits it:
+     3d-elevations        3D views of buildings
+     plans-and-drawings   floor plans, elevations, sections, survey drawings
+     3d-interiors         3D views of rooms, kitchens and interiors
+     on-site              real photos from your sites
+
+2. Optional: rename the photo to the caption you want under it,
+   for example "Two-storey house, Pulwama.jpg".
+   Photos still named like "IMG_1234" or "WhatsApp Image ..." get a plain caption.
+
+3. Double-click "Add photos.bat" in the website folder.
+   New photos appear first in the gallery. The originals move to "done".
+
+To remove a photo or change a caption: open gallery\photos.json in Notepad,
+delete or edit its entry, save, and double-click "Add photos.bat" again.
+
+Only add your own work. Photos downloaded from other websites belong to
+someone else and must not go on your site.

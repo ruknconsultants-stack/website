@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rukn Engineering Consultants</title>
+<meta name="claude:search" content="A complete business website for an engineering and building-design consultancy: services, a filterable gallery of 3D elevations, drawings and site photos with a full-screen viewer, building permission in six steps with a documents checklist, engineering codes, an eight-step process, engineers, districts served, FAQs and an enquiry form that prepares a WhatsApp message. Slate blue and copper on a faint blueprint grid, with a hero illustration of a house drawn half as a plan and half as a finished 3D elevation, beside a crane, mountains and a chinar tree. Also: company website, consultancy landing page, civil engineering firm site.">
+<meta name="description" content="Rukn Engineering Consultants, Pampore: online building permission, building plans, 3D elevations, interiors, earthquake-resistant structural design, BOQ, DPR, land survey, construction and supervision across Jammu & Kashmir.">
+<meta property="og:title" content="Rukn Engineering Consultants Pvt. Ltd.">
+<meta property="og:description" content="Design, engineering and building permission across Jammu & Kashmir. Call +91 88998 81007.">
+<meta property="og:image" content="assets/icon-512.png">
+<meta name="theme-color" content="#15293B">
+<link rel="icon" href="assets/favicon.ico">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&display=swap">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService",
+ "name":"Rukn Engineering Consultants Private Limited","alternateName":"Rukn Engineering Consultants",
+ "description":"Building permission, building plans, 3D elevations, interiors, structural design, BOQ, DPR, survey, construction and supervision across Jammu and Kashmir.",
+ "telephone":"+91 88998 81007","email":"ruknconsultants@gmail.com",
+ "address":{"@type":"PostalAddress","streetAddress":"Mir's Town Inn Mall, Frestabal","addressLocality":"Pampore","addressRegion":"Jammu and Kashmir","postalCode":"192121","addressCountry":"IN"},
+ "areaServed":"Jammu and Kashmir",
+ "contactPoint":[{"@type":"ContactPoint","telephone":"+91 88998 81007","contactType":"customer service"},{"@type":"ContactPoint","telephone":"+91 88998 82007","contactType":"customer service"}]}
+</script>
+<style>
+:root{color-scheme:light dark;
+  --slate:#15293B;--deep:#0D1B28;--cu:#C8602A;--btn:#B5531F;
+  --bg:light-dark(#ffffff,#0D1B28);--alt:light-dark(#EEEBE5,#102131);--card:light-dark(#ffffff,#15283A);
+  --ink:light-dark(#1E2328,#E3E9EE);--head:light-dark(#15293B,#ffffff);--mute:light-dark(#56636E,#9DAEBD);
+  --line:light-dark(#D5DEE6,#243B50);--acc:light-dark(#B0501C,#E58450);--tile:light-dark(#EEEBE5,#15283A);
+  --i1:light-dark(#15293B,#D5DEE6);--i2:#C8602A}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,system-ui,"Segoe UI",sans-serif;overflow-x:clip}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+h1,h2{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.01em;line-height:1.05;color:var(--head);margin:0 0 18px}
+h1{font-size:clamp(34px,4.2vw,52px)}
+h2{font-size:clamp(32px,3.8vw,46px)}
+h3{font-size:19px;font-weight:600;color:var(--head);margin:0 0 4px;line-height:1.3}
+p{margin:0 0 16px}
+ul,ol{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid #E58450;outline-offset:2px}
+.band{padding-block:clamp(56px,7vw,100px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+.alt{background:var(--alt)}
+.dark{background-color:var(--slate);color:#DCE4EB;--head:#fff;--mute:#A9B9C7;--line:#2B4561;--card:#1B3249;--tile:#1F3850;--i1:#D5DEE6;--acc:#E58450;
+  background-image:linear-gradient(#ffffff09 1px,transparent 1px),linear-gradient(90deg,#ffffff09 1px,transparent 1px);background-size:32px 32px}
+.lead{font-size:clamp(18px,1.5vw,20px);max-width:62ch}
+.mute{color:var(--mute)}
+.small{font-size:15px;color:var(--mute)}
+.scroll{overflow-x:auto}
+.ic{display:block;width:24px;height:24px;flex:none}
+.ic svg{width:100%;height:100%}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:11px 20px;border-radius:6px;font:600 17px/1.2 Barlow,system-ui,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;white-space:nowrap}
+.btn .ic{width:22px;height:22px;--i1:currentColor;--i2:currentColor}
+.btn.cu{background:var(--btn);color:#fff}.btn.cu:hover{background:#9E4719}
+.btn.ghost{border-color:#ffffff59;color:#fff}.btn.ghost:hover{border-color:#fff;background:#ffffff10}
+
+/* header */
+.top{position:sticky;top:0;z-index:30;background:var(--slate);border-bottom:1px solid #2B4561;padding-inline:max(5vw,16px)}
+.bar{max-width:1240px;margin:auto;display:flex;align-items:center;gap:20px;padding-block:10px}
+.brand img{height:50px;width:auto}
+.top nav{display:flex;gap:2px;margin-left:auto;scrollbar-width:none}
+.top nav::-webkit-scrollbar{display:none}
+.top nav a{flex:none;padding:10px 12px;border-radius:6px;color:#DCE4EB;text-decoration:none;font-weight:500}
+.top nav a:hover{background:#ffffff14;color:#fff}
+@media(max-width:1120px){.bar{flex-wrap:wrap;gap:6px 16px}.bar>.btn{margin-left:auto}.top nav{order:3;width:100%;margin:0 -12px}html{scroll-padding-top:124px}}
+@media(max-width:420px){.bar>.btn{padding-inline:14px}.bar>.btn .n{display:none}}
+
+/* hero */
+.hero{padding-top:clamp(36px,5vw,72px);padding-bottom:0}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(24px,4vw,56px);align-items:center}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:6px 14px 6px 10px;border:1px solid #ffffff33;border-radius:99px;font-size:15px;color:#fff;margin-bottom:22px}
+.chip .ic{--i1:#D5DEE6}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hart{margin:0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.creds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #2B4561;margin-top:clamp(28px,4vw,48px)}
+.creds li{padding:22px 20px 26px 0}
+.creds li+li{padding-left:20px;border-left:1px solid #2B4561}
+.creds b{display:block;font:700 23px/1.15 "Barlow Condensed","Arial Narrow",sans-serif;text-transform:uppercase;color:#fff;margin-bottom:4px}
+.creds span{font-size:15px;color:#A9B9C7}
+@media(max-width:900px){.hgrid{grid-template-columns:minmax(0,1fr)}.creds{grid-template-columns:repeat(2,minmax(0,1fr))}.creds li:nth-child(3){padding-left:0;border-left:0}.creds li:nth-child(n+3){border-top:1px solid #2B4561}}
+@media(max-width:480px){.creds{grid-template-columns:minmax(0,1fr)}.creds li,.creds li+li{padding:16px 0;border-left:0}.creds li+li{border-top:1px solid #2B4561}}
+
+/* services */
+.shead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 56px;align-items:end;margin-bottom:28px}
+.types{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:44px}
+.types li{display:flex;align-items:center;gap:8px;padding:8px 16px 8px 12px;border:1px solid var(--line);border-radius:99px;font-weight:500}
+.grp{display:grid;grid-template-columns:230px minmax(0,1fr);gap:20px 32px;padding-block:30px;border-top:1px solid var(--line)}
+.grp>h3{font:700 26px/1.1 "Barlow Condensed","Arial Narrow",sans-serif;text-transform:uppercase}
+.svc{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:24px 32px}
+.svc li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:14px;align-items:start}
+.svc .ic{width:48px;height:48px;padding:9px;border-radius:8px;background:var(--tile)}
+.svc p{margin:0;color:var(--mute);font-size:16px;line-height:1.5}
+@media(max-width:760px){.shead,.grp{grid-template-columns:minmax(0,1fr)}}
+
+/* gallery */
+.gfil{display:flex;gap:8px;margin:0 0 22px;padding-bottom:4px;scrollbar-width:none}
+.gf{flex:none;min-height:44px;padding:8px 16px;border:1px solid var(--line);border-radius:99px;background:var(--card);color:var(--head);font:500 16px Barlow,system-ui,sans-serif;cursor:pointer}
+.gf span{color:var(--mute);margin-left:4px}
+.gf[aria-pressed=true]{background:var(--slate);border-color:var(--slate);color:#fff}
+.gf[aria-pressed=true] span{color:#F1A777}
+.ggrid{display:flex;flex-wrap:wrap;gap:8px}
+.ggrid::after{content:"";flex-grow:999999}
+.gi{position:relative;display:block;flex:calc(var(--r)*100) 1 calc(var(--r)*230px);aspect-ratio:var(--r);overflow:hidden;border-radius:6px;background:#1B3249}
+.gi img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.gi span{position:absolute;inset:auto 0 0;padding:28px 12px 10px;background:linear-gradient(transparent,#0D1B28E6);color:#fff;font-size:15px;line-height:1.3;opacity:0;transition:opacity .2s}
+.gi:hover img,.gi:focus-visible img{transform:scale(1.03)}
+.gi:hover span,.gi:focus-visible span{opacity:1}
+.gi[hidden]{display:none}
+@media(hover:none){.gi span{opacity:1;font-size:14px}}
+@media(max-width:600px){.gi{flex-basis:calc(var(--r)*150px)}}
+dialog#lb{width:100vw;height:100vh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#0A141Ef2;color:#fff}
+dialog#lb::backdrop{background:#0A141E}
+#lb figure{margin:0;height:100%;display:grid;grid-template-rows:minmax(0,1fr) auto;place-items:center;padding:56px 64px 18px}
+#lb img{max-width:100%;max-height:100%;object-fit:contain;border-radius:4px}
+#lb figcaption{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;padding-top:14px;font-size:16px;text-align:center}
+.lbn{color:#A9B9C7}
+.lbb{position:absolute;width:48px;height:48px;border:0;border-radius:50%;background:#ffffff1f;color:#fff;font:400 32px/1 Barlow,system-ui,sans-serif;cursor:pointer}
+.lbb:hover{background:#ffffff3a}
+.lbx{top:12px;right:12px}.lbp{left:10px;top:50%;translate:0 -50%}.lbq{right:10px;top:50%;translate:0 -50%}
+@media(max-width:600px){#lb figure{padding:60px 8px 16px}.lbp,.lbq{top:auto;bottom:12px;translate:none}.lbp{left:12px}.lbq{right:12px}#lb figcaption{padding-inline:60px}}
+
+/* permission */
+.pgrid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.six{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,auto);grid-auto-flow:column;gap:26px 32px;margin:36px 0 28px;counter-reset:n}
+.six li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px}
+.six li::before{counter-increment:n;content:counter(n);width:36px;height:36px;border-radius:50%;background:var(--cu);color:#fff;font:700 20px/36px "Barlow Condensed","Arial Narrow",sans-serif;text-align:center}
+.six p{margin:0;color:var(--mute);font-size:16px;line-height:1.5}
+.card{background:var(--card);border-radius:10px;padding:clamp(22px,3vw,32px)}
+.card h3+ul{margin-top:12px}
+.tick li{position:relative;padding:5px 0 5px 28px;font-size:16px;line-height:1.45}
+.tick li::before{content:"";position:absolute;left:3px;top:11px;width:11px;height:6px;border-left:2px solid var(--cu);border-bottom:2px solid var(--cu);transform:rotate(-45deg)}
+.card hr{border:0;border-top:1px solid var(--line);margin:22px 0}
+@media(max-width:900px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.six{grid-template-columns:minmax(0,1fr);grid-auto-flow:row;grid-template-rows:none}}
+
+/* engineering */
+.egrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.codes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 32px;margin:34px 0 0}
+.codes dt{font:700 clamp(34px,3.4vw,44px)/1 "Barlow Condensed","Arial Narrow",sans-serif;color:var(--acc);margin-bottom:6px}
+.codes dd{margin:0;font-size:16px;line-height:1.5;color:var(--mute)}
+.frame{margin:0 0 28px}
+.frame text{font:500 15px Barlow,system-ui,sans-serif;fill:var(--mute)}
+.dwg{columns:2;column-gap:28px}
+.dwg li{break-inside:avoid}
+@media(max-width:860px){.egrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:460px){.codes,.dwg{grid-template-columns:minmax(0,1fr);columns:1}}
+
+/* process */
+.track{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:44px 28px;margin-top:44px;counter-reset:s}
+.track li{position:relative;border-top:2px solid var(--line);padding-top:24px}
+.track li::before{counter-increment:s;content:counter(s);position:absolute;top:-16px;left:0;width:30px;height:30px;border-radius:50%;background:var(--cu);color:#fff;font:700 17px/30px "Barlow Condensed","Arial Narrow",sans-serif;text-align:center}
+.track .ic{position:absolute;top:-17px;right:0;width:34px;height:34px;padding:4px;background:var(--bg)}
+.track p{margin:0;color:var(--mute);font-size:16px;line-height:1.5}
+@media(max-width:900px){.track{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.track{grid-template-columns:minmax(0,1fr)}}
+
+/* about */
+.agrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.team{display:grid;gap:18px}
+.eng{display:grid;grid-template-columns:72px minmax(0,1fr);gap:18px;align-items:center;background:var(--card);border-radius:10px;padding:22px}
+.mono{width:72px;height:72px;border-radius:50%;background:var(--slate);color:#fff;display:grid;place-items:center;font:700 26px "Barlow Condensed","Arial Narrow",sans-serif;border:3px solid var(--cu)}
+.eng p{margin:0;color:var(--mute);font-size:16px}
+.pillar{display:flex;gap:22px;align-items:center;margin-top:28px}
+.pillar svg{width:64px;flex:none}
+.pillar p{margin:0;font-size:16px;color:var(--mute);max-width:46ch}
+@media(max-width:860px){.agrid{grid-template-columns:minmax(0,1fr)}}
+
+/* areas */
+.ar{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 56px;margin-top:36px}
+.ar h3{margin-bottom:14px}
+.dist{display:flex;flex-wrap:wrap;gap:8px}
+.dist li{padding:7px 14px;border:1px solid #33506D;border-radius:99px;font-size:16px;background:#ffffff08}
+.dist li.home{border-color:var(--cu);background:#C8602A26;color:#fff}
+@media(max-width:760px){.ar{grid-template-columns:minmax(0,1fr)}}
+
+/* faq */
+.fgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:24px clamp(32px,5vw,72px)}
+details{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:18px 0;font-weight:600;font-size:18px;color:var(--head);min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:600 28px/1 Barlow,sans-serif;color:var(--acc);flex:none}
+details[open] summary::after{content:"\2013"}
+details p{color:var(--mute);max-width:66ch;margin-top:-4px}
+@media(max-width:860px){.fgrid{grid-template-columns:minmax(0,1fr)}}
+
+/* contact */
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.phone{display:block;width:fit-content;font:700 clamp(34px,4vw,48px)/1.15 "Barlow Condensed","Arial Narrow",sans-serif;color:#fff;text-decoration:none}
+.phone:hover{color:#F1A777}
+.cl{margin-top:26px;display:grid;gap:16px}
+.cl li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;align-items:start}
+.cl .ic{width:26px;height:26px}
+.cl a{color:#fff}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+form h3,form .full{grid-column:1/-1}
+label{display:grid;gap:6px;font-size:15px;font-weight:500;color:#DCE4EB}
+input,select,textarea{width:100%;min-height:48px;padding:10px 12px;border:1px solid #3A5672;border-radius:6px;background:#10202F;color:#fff;font:16px/1.4 Barlow,system-ui,sans-serif}
+textarea{min-height:110px;resize:vertical}
+input::placeholder,textarea::placeholder{color:#8296A8}
+input:focus,select:focus,textarea:focus{border-color:#E58450;outline:2px solid #E5845055}
+.acts{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+@media(max-width:860px){.cgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){form{grid-template-columns:minmax(0,1fr)}}
+
+/* footer */
+.foot{background:var(--deep);color:#A9B9C7;padding:44px max(5vw,16px) 88px}
+@media(min-width:901px){.foot{padding-bottom:44px}}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
+.foot img{height:56px;width:auto}
+.foot nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+.foot nav a{text-decoration:none;color:#DCE4EB;padding:8px 0}
+.foot nav a:hover{color:#fff;text-decoration:underline}
+.legal{flex-basis:100%;border-top:1px solid #22384C;padding-top:18px;font-size:15px}
+
+.fab{position:fixed;right:16px;bottom:16px;z-index:40;box-shadow:0 6px 20px #0006;border-radius:99px}
+@media(min-width:901px){.fab{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.gi img,.gi span{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="#top" aria-label="Rukn Engineering Consultants, home"><img src="assets/logo-reverse.svg" alt="Rukn Engineering Consultants Private Limited" width="129" height="50"></a>
+    <nav class="scroll" aria-label="Main">
+      <a href="#services">Services</a><a href="#work">Our work</a><a href="#permission">Building permission</a><a href="#engineering">Engineering</a><a href="#process">How we work</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn cu" href="tel:+918899881007"><i class="ic" data-i="call"></i><span>Call<span class="n"> 88998 81007</span></span></a>
+  </div>
+</header>
+
+<main>
+<section class="hero dark band" id="top">
+  <div class="wrap hgrid">
+    <div>
+      <span class="chip"><i class="ic" data-i="engineer"></i>Registered Technical Person (Structural), J&amp;K</span>
+      <h1>Design, engineering and building permission across Jammu &amp; Kashmir</h1>
+      <p class="lead">Registered structural engineers based in Pampore. We prepare plans, 3D elevations, interiors, structural designs, BOQs and DPRs, file your online building permission, and build or supervise your house, shop or commercial building.</p>
+      <div class="cta">
+        <a class="btn cu" href="tel:+918899881007"><i class="ic" data-i="call"></i>Call +91 88998 81007</a>
+        <a class="btn ghost" href="https://wa.me/918899881007?text=Hello%20Rukn%20Engineering%20Consultants%2C%20I%20would%20like%20to%20discuss%20a%20building%20project." target="_blank" rel="noopener"><i class="ic" data-i="message"></i>WhatsApp us</a>
+      </div>
+    </div>
+    <figure class="hart">
+      <svg viewBox="0 0 640 500" role="img" aria-label="A two-storey house, the left half drawn as an architectural drawing with grid lines and levels, the right half shown as a finished 3D elevation, with a tower crane, snow-capped mountains and a copper chinar tree">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15293B" stop-opacity="0"/><stop offset="1" stop-color="#2D4D6B"/></linearGradient>
+          <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#E58450" stop-opacity=".55"/><stop offset="1" stop-color="#E58450" stop-opacity="0"/></radialGradient>
+          <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#CFE1EC"/><stop offset="1" stop-color="#4C7390"/></linearGradient>
+          <linearGradient id="roof" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5A6F82"/><stop offset="1" stop-color="#2E4256"/></linearGradient>
+          <pattern id="brick" width="16" height="8" patternUnits="userSpaceOnUse"><rect width="16" height="8" fill="#A85B37"/><path d="M0 7.5H16M8 0V4M0 3.5H16M0 4V8M16 4V8" stroke="#8C472A" stroke-width="1"/></pattern>
+        </defs>
+        <rect x="0" y="40" width="640" height="390" fill="url(#sky)"/>
+        <circle cx="150" cy="215" r="150" fill="url(#sun)"/>
+        <!-- far range -->
+        <path d="M0 262 60 218 105 240 170 176 215 206 262 166 330 222 390 192 452 230 515 182 575 216 640 196V340H0Z" fill="#2E4A66"/>
+        <path d="M150 194 170 176 192 193 181 190 172 198 162 191ZM243 182 262 166 283 183 272 180 263 188 253 181ZM497 197 515 182 535 198 524 195 516 202 507 196Z" fill="#CBD8E4"/>
+        <!-- near range -->
+        <path d="M0 300C60 272 110 262 160 280S262 262 330 268 430 300 500 286 600 280 640 292V430H0Z" fill="#1E3852"/>
+        <!-- crane -->
+        <g stroke="#C8602A" stroke-width="1.6" fill="none" stroke-linejoin="round" opacity=".95">
+          <path d="M96 420V122M108 420V122M96 420 108 395 96 370 108 345 96 320 108 295 96 270 108 245 96 220 108 195 96 170 108 145 96 122"/>
+          <path d="M60 112H330M60 122H330M60 122 75 112 90 122 105 112 120 122 135 112 150 122 165 112 180 122 195 112 210 122 225 112 240 122 255 112 270 122 285 112 300 122 315 112 330 122M96 112 102 90 108 112M102 90 60 112M102 90 300 112M250 122V148"/>
+        </g>
+        <rect x="60" y="122" width="22" height="12" fill="#C8602A"/>
+        <rect x="226" y="148" width="48" height="6" fill="#C8602A"/>
+        <!-- ground -->
+        <rect x="0" y="420" width="640" height="80" fill="#0F2233"/>
+        <path d="M0 420H640" stroke="#2E4A64" stroke-width="1.5"/>
+        <!-- rendered half -->
+        <path d="M488 420 530 405 612 418 576 433Z" fill="#000" opacity=".28"/>
+        <path d="M480 250 526 232V320L480 335Z" fill="#BDB2A2"/>
+        <path d="M480 335 526 320V327L480 342Z" fill="#A69C8D"/>
+        <path d="M480 342 526 327V396L480 410Z" fill="#7C4026"/>
+        <path d="M495 270 512 263V292L495 299Z" fill="#41637D"/>
+        <path d="M488 410 530 396V405L488 420Z" fill="#535C63"/>
+        <path d="M330 171 488 250H330Z" fill="#EDE6DA"/>
+        <rect x="330" y="250" width="150" height="85" fill="#EDE6DA"/>
+        <rect x="330" y="250" width="150" height="6" fill="#000" opacity=".12"/>
+        <rect x="330" y="205" width="15" height="33" fill="url(#glass)" stroke="#F7F3EC" stroke-width="2"/>
+        <rect x="330" y="335" width="150" height="7" fill="#CFC6B8"/>
+        <rect x="330" y="342" width="150" height="68" fill="url(#brick)"/>
+        <rect x="330" y="410" width="158" height="10" fill="#6E7880"/>
+        <g stroke="#F7F3EC" stroke-width="3"><rect x="380" y="275" width="60" height="45" fill="url(#glass)"/><rect x="380" y="355" width="60" height="40" fill="url(#glass)"/></g>
+        <path d="M410 275V320M380 297H440M410 355V395M380 375H440" stroke="#F7F3EC" stroke-width="2"/>
+        <rect x="376" y="320" width="68" height="4" fill="#F7F3EC"/><rect x="376" y="395" width="68" height="4" fill="#F7F3EC"/>
+        <rect x="330" y="352" width="20" height="58" fill="#6B3A22" stroke="#F7F3EC" stroke-width="2"/>
+        <rect x="330" y="410" width="28" height="10" fill="#8A939A"/>
+        <path d="M330 165 378 146 548 231 500 250Z" fill="url(#roof)"/>
+        <path d="M428 196 441 191V168L428 173Z" fill="#8A4E30"/><path d="M425 173 431 170 444 166 438 169Z" fill="#5A3220"/>
+        <path d="M330 163 502 249V257L330 171Z" fill="#2B3D4F"/>
+        <path d="M330 165 378 146" stroke="#9FB2C3" stroke-width="1.5"/>
+        <!-- drawing half -->
+        <rect x="180" y="250" width="150" height="170" fill="#D5DEE6" opacity=".05"/>
+        <g stroke="#D5DEE6" stroke-width="1.6" fill="none" opacity=".9">
+          <path d="M330 250H180V420H330M330 165 160 250H330M160 250V258H330M330 205H315V238H330M180 335H330M180 341H330M172 420H330M176 410H330M330 352H310V410"/>
+          <rect x="220" y="275" width="60" height="45"/><rect x="220" y="355" width="60" height="40"/>
+          <path d="M250 275V320M220 297H280M250 355V395M220 375H280" stroke-width="1"/>
+        </g>
+        <g stroke="#C8602A" stroke-width="1" fill="none" stroke-dasharray="8 4 2 4"><path d="M180 140V448M255 140V448M330 140V448"/></g>
+        <g stroke="#D5DEE6" stroke-width="1" stroke-dasharray="3 3" opacity=".7"><path d="M118 250H178M118 335H178M118 420H170"/></g>
+        <path d="M152 243 158 250 164 243ZM152 328 158 335 164 328ZM152 413 158 420 164 413Z" fill="#D5DEE6"/>
+        <g font-family="Barlow,system-ui,sans-serif" font-size="13" fill="#D5DEE6"><text x="120" y="245">+6.00</text><text x="120" y="330">+3.00</text><text x="120" y="415">±0.00</text></g>
+        <g stroke="#D5DEE6" stroke-width="1"><path d="M180 438H480M175 443 185 433M475 443 485 433"/></g>
+        <text x="405" y="434" font-family="Barlow,system-ui,sans-serif" font-size="13" fill="#D5DEE6" text-anchor="middle">12.20 m</text>
+        <g stroke="#C8602A" stroke-width="1.5" fill="#0F2233"><circle cx="180" cy="462" r="10"/><circle cx="255" cy="462" r="10"/><circle cx="330" cy="462" r="10"/></g>
+        <g font-family="Barlow,system-ui,sans-serif" font-size="12" font-weight="600" fill="#E3E9EE" text-anchor="middle"><text x="180" y="466">A</text><text x="255" y="466">B</text><text x="330" y="466">C</text></g>
+        <!-- chinar -->
+        <ellipse cx="598" cy="424" rx="40" ry="5" fill="#000" opacity=".3"/>
+        <path d="M594 422C592 400 593 380 590 362L583 338M591 372 604 346" stroke="#4A3426" stroke-width="7" fill="none" stroke-linecap="round"/>
+        <circle cx="592" cy="330" r="38" fill="#A84E22"/><circle cx="566" cy="346" r="25" fill="#B85A28"/><circle cx="615" cy="348" r="27" fill="#9A4520"/>
+        <circle cx="580" cy="312" r="28" fill="#C8602A"/><circle cx="607" cy="318" r="26" fill="#BE5A27"/><circle cx="584" cy="298" r="19" fill="#E07A45"/><circle cx="562" cy="324" r="14" fill="#D96E38"/>
+        <g font-family="Barlow,system-ui,sans-serif" font-size="14" fill="#A9B9C7" text-anchor="middle"><text x="255" y="493">Architectural drawing</text><text x="430" y="493">3D elevation</text></g>
+      </svg>
+    </figure>
+  </div>
+  <ul class="wrap creds">
+    <li><b>Registered Technical Person</b><span>Structural, Jammu &amp; Kashmir</span></li>
+    <li><b>Online building permission</b><span>Drawings, filing and follow-up</span></li>
+    <li><b>Earthquake-resistant design</b><span>To Indian Standard codes</span></li>
+    <li><b>All of J&amp;K</b><span>Office in Pampore, sites in both divisions</span></li>
+  </ul>
+</section>
+
+<section class="band" id="services">
+  <div class="wrap">
+    <div class="shead">
+      <h2>One firm, from your plot to the keys</h2>
+      <p class="lead mute">Take a single service, such as permission drawings or a BOQ, or hand us the whole job. Either way, your plans, structure, estimate and site work come from one team.</p>
+    </div>
+    <ul class="types" aria-label="Buildings we work on">
+      <li><i class="ic" data-i="homes"></i>Residential houses</li>
+      <li><i class="ic" data-i="homes"></i>Apartments</li>
+      <li><i class="ic" data-i="shops"></i>Shops and showrooms</li>
+      <li><i class="ic" data-i="shops"></i>Commercial complexes</li>
+      <li><i class="ic" data-i="offices"></i>Offices</li>
+      <li><i class="ic" data-i="offices"></i>Institutional buildings</li>
+    </ul>
+
+    <div class="grp"><h3>Survey and permission</h3><ul class="svc">
+      <li><i class="ic" data-i="building-permission"></i><div><h3>Online building permission</h3><p>Drawings to the bye-laws, online filing through our Registered Technical Person, and follow-up until the permission is issued.</p></div></li>
+      <li><i class="ic" data-i="land-survey"></i><div><h3>Land survey and demarcation</h3><p>Plot survey with the area in Kanal and Marla, and boundary marking on site.</p></div></li>
+      <li><i class="ic" data-i="contour-survey"></i><div><h3>Contour survey</h3><p>Ground levels for sloping plots, cutting and filling, roads and drainage.</p></div></li>
+      <li><i class="ic" data-i="soil-testing"></i><div><h3>Soil testing</h3><p>Soil investigation, so foundations are sized for the ground you actually have.</p></div></li>
+    </ul></div>
+
+    <div class="grp"><h3>Architecture and interiors</h3><ul class="svc">
+      <li><i class="ic" data-i="architecture"></i><div><h3>Building plans</h3><p>Site plans, floor plans and sections for houses, shops and commercial buildings.</p></div></li>
+      <li><i class="ic" data-i="3d-views"></i><div><h3>3D elevations</h3><p>Realistic exterior views, so you choose the look before construction starts.</p></div></li>
+      <li><i class="ic" data-i="interiors"></i><div><h3>Interior design</h3><p>Room layouts, false ceilings, kitchens, wardrobes and finishes, shown in 3D.</p></div></li>
+      <li><i class="ic" data-i="landscape"></i><div><h3>Landscape</h3><p>Lawns, driveways, gates, boundary walls and outdoor spaces.</p></div></li>
+    </ul></div>
+
+    <div class="grp"><h3>Structural engineering</h3><ul class="svc">
+      <li><i class="ic" data-i="structural-design"></i><div><h3>Structural design</h3><p>RCC and steel frames: foundations, columns, beams, slabs and staircases.</p></div></li>
+      <li><i class="ic" data-i="earthquake-design"></i><div><h3>Earthquake-resistant design</h3><p>Seismic analysis and ductile detailing, so the frame holds together in a quake.</p></div></li>
+      <li><i class="ic" data-i="engineer"></i><div><h3>Structural stability certificate</h3><p>Signed by our registered structural engineer, for new and existing buildings.</p></div></li>
+    </ul></div>
+
+    <div class="grp"><h3>Estimates and reports</h3><ul class="svc">
+      <li><i class="ic" data-i="estimates-and-boq"></i><div><h3>BOQ and estimates</h3><p>Bill of quantities with rate analysis, to budget and to compare contractor quotes fairly.</p></div></li>
+      <li><i class="ic" data-i="fees"></i><div><h3>DPR preparation</h3><p>Detailed project reports with design, cost and schedule, for banks, departments and schemes.</p></div></li>
+    </ul></div>
+
+    <div class="grp"><h3>Construction</h3><ul class="svc">
+      <li><i class="ic" data-i="construction"></i><div><h3>Construction</h3><p>Your house or commercial building built by our team, stage by stage, to the approved drawings.</p></div></li>
+      <li><i class="ic" data-i="supervision-and-quality"></i><div><h3>Supervision and quality checks</h3><p>Engineer visits at key stages: layout, footings, steel before every pour, and finishing.</p></div></li>
+    </ul></div>
+  </div>
+</section>
+
+<section class="band alt" id="work">
+  <div class="wrap">
+    <div class="shead">
+      <h2>Our work</h2>
+      <p class="lead mute">3D elevations, drawings and photos from our projects. Tap any picture to see it full size.</p>
+    </div>
+    <!-- GALLERY:START (made by add-photos.py; edit gallery/photos.json, not this block) -->
+    <div class="gfil scroll" role="group" aria-label="Filter photos"><button type="button" class="gf" data-f="all" aria-pressed="true">All <span>56</span></button><button type="button" class="gf" data-f="3d" aria-pressed="false">3D elevations <span>18</span></button><button type="button" class="gf" data-f="plans" aria-pressed="false">Plans and drawings <span>14</span></button><button type="button" class="gf" data-f="interiors" aria-pressed="false">3D interiors <span>6</span></button><button type="button" class="gf" data-f="site" aria-pressed="false">On site <span>18</span></button></div>
+    <div class="ggrid" id="ggrid">
+      <a class="gi" href="gallery/3d-01.jpg" data-cat="3d" style="--r:1.077"><img src="gallery/3d-01-t.jpg" alt="Multi-storey brick building on a sloping site, night render" width="517" height="480" loading="lazy" decoding="async"><span>Multi-storey brick building on a sloping site, night render</span></a>
+      <a class="gi" href="gallery/site-01.jpg" data-cat="site" style="--r:0.808"><img src="gallery/site-01-t.jpg" alt="Carved wooden ceiling and wall panelling" width="388" height="480" loading="lazy" decoding="async"><span>Carved wooden ceiling and wall panelling</span></a>
+      <a class="gi" href="gallery/3d-02.jpg" data-cat="3d" style="--r:1.083"><img src="gallery/3d-02-t.jpg" alt="Brick villa with a central gable, night render" width="520" height="480" loading="lazy" decoding="async"><span>Brick villa with a central gable, night render</span></a>
+      <a class="gi" href="gallery/plans-01.jpg" data-cat="plans" style="--r:1.117"><img src="gallery/plans-01-t.jpg" alt="Rendered ground floor plan with Rukn title block" width="536" height="480" loading="lazy" decoding="async"><span>Rendered ground floor plan with Rukn title block</span></a>
+      <a class="gi" href="gallery/site-02.jpg" data-cat="site" style="--r:1.333"><img src="gallery/site-02-t.jpg" alt="Coffered ceiling with carved panels" width="640" height="480" loading="lazy" decoding="async"><span>Coffered ceiling with carved panels</span></a>
+      <a class="gi" href="gallery/3d-03.jpg" data-cat="3d" style="--r:1.285"><img src="gallery/3d-03-t.jpg" alt="Mosque with dome and minarets, 3D model" width="617" height="480" loading="lazy" decoding="async"><span>Mosque with dome and minarets, 3D model</span></a>
+      <a class="gi" href="gallery/interiors-01.jpg" data-cat="interiors" style="--r:1.452"><img src="gallery/interiors-01-t.jpg" alt="3D cut-away of a house with its staircase" width="697" height="480" loading="lazy" decoding="async"><span>3D cut-away of a house with its staircase</span></a>
+      <a class="gi" href="gallery/3d-04.jpg" data-cat="3d" style="--r:1.502"><img src="gallery/3d-04-t.jpg" alt="Two-storey brick house with gables, night render" width="721" height="480" loading="lazy" decoding="async"><span>Two-storey brick house with gables, night render</span></a>
+      <a class="gi" href="gallery/site-03.jpg" data-cat="site" style="--r:1.317"><img src="gallery/site-03-t.jpg" alt="Brickwork with new window openings marked on site" width="632" height="480" loading="lazy" decoding="async"><span>Brickwork with new window openings marked on site</span></a>
+      <a class="gi" href="gallery/plans-02.jpg" data-cat="plans" style="--r:1.235"><img src="gallery/plans-02-t.jpg" alt="Front elevation drawing" width="593" height="480" loading="lazy" decoding="async"><span>Front elevation drawing</span></a>
+      <a class="gi" href="gallery/3d-05.jpg" data-cat="3d" style="--r:1.242"><img src="gallery/3d-05-t.jpg" alt="Modern A-frame house with a glass gable, 3D model" width="596" height="480" loading="lazy" decoding="async"><span>Modern A-frame house with a glass gable, 3D model</span></a>
+      <a class="gi" href="gallery/site-04.jpg" data-cat="site" style="--r:1.694"><img src="gallery/site-04-t.jpg" alt="Patterned ceiling with wall panelling" width="813" height="480" loading="lazy" decoding="async"><span>Patterned ceiling with wall panelling</span></a>
+      <a class="gi" href="gallery/3d-06.jpg" data-cat="3d" style="--r:1.048"><img src="gallery/3d-06-t.jpg" alt="Multi-storey brick building, 3D model" width="503" height="480" loading="lazy" decoding="async"><span>Multi-storey brick building, 3D model</span></a>
+      <a class="gi" href="gallery/plans-03.jpg" data-cat="plans" style="--r:1.027"><img src="gallery/plans-03-t.jpg" alt="Furnished ground floor plan with room areas" width="493" height="480" loading="lazy" decoding="async"><span>Furnished ground floor plan with room areas</span></a>
+      <a class="gi" href="gallery/interiors-02.jpg" data-cat="interiors" style="--r:1.379"><img src="gallery/interiors-02-t.jpg" alt="L-shaped modular kitchen, 3D model" width="662" height="480" loading="lazy" decoding="async"><span>L-shaped modular kitchen, 3D model</span></a>
+      <a class="gi" href="gallery/3d-07.jpg" data-cat="3d" style="--r:1.581"><img src="gallery/3d-07-t.jpg" alt="Brick house with a columned porch, night render" width="759" height="480" loading="lazy" decoding="async"><span>Brick house with a columned porch, night render</span></a>
+      <a class="gi" href="gallery/site-05.jpg" data-cat="site" style="--r:1.333"><img src="gallery/site-05-t.jpg" alt="Decorative ceiling before final finishing" width="640" height="480" loading="lazy" decoding="async"><span>Decorative ceiling before final finishing</span></a>
+      <a class="gi" href="gallery/3d-08.jpg" data-cat="3d" style="--r:1.212"><img src="gallery/3d-08-t.jpg" alt="Brick and stone house with a dark roof, 3D model" width="582" height="480" loading="lazy" decoding="async"><span>Brick and stone house with a dark roof, 3D model</span></a>
+      <a class="gi" href="gallery/plans-04.jpg" data-cat="plans" style="--r:1.773"><img src="gallery/plans-04-t.jpg" alt="Land survey: plot areas in Kanal and Marla" width="851" height="480" loading="lazy" decoding="async"><span>Land survey: plot areas in Kanal and Marla</span></a>
+      <a class="gi" href="gallery/site-06.jpg" data-cat="site" style="--r:2.222"><img src="gallery/site-06-t.jpg" alt="Fitted wardrobes and dressing unit" width="1000" height="450" loading="lazy" decoding="async"><span>Fitted wardrobes and dressing unit</span></a>
+      <a class="gi" href="gallery/3d-09.jpg" data-cat="3d" style="--r:1.267"><img src="gallery/3d-09-t.jpg" alt="Large brick residence, 3D model" width="608" height="480" loading="lazy" decoding="async"><span>Large brick residence, 3D model</span></a>
+      <a class="gi" href="gallery/interiors-03.jpg" data-cat="interiors" style="--r:1.777"><img src="gallery/interiors-03-t.jpg" alt="Living room and staircase, interior 3D view" width="853" height="480" loading="lazy" decoding="async"><span>Living room and staircase, interior 3D view</span></a>
+      <a class="gi" href="gallery/site-07.jpg" data-cat="site" style="--r:1.333"><img src="gallery/site-07-t.jpg" alt="Wall panelling and partition in progress" width="640" height="480" loading="lazy" decoding="async"><span>Wall panelling and partition in progress</span></a>
+      <a class="gi" href="gallery/3d-10.jpg" data-cat="3d" style="--r:1.346"><img src="gallery/3d-10-t.jpg" alt="Three-storey house with ground-floor parking, 3D model" width="646" height="480" loading="lazy" decoding="async"><span>Three-storey house with ground-floor parking, 3D model</span></a>
+      <a class="gi" href="gallery/plans-05.jpg" data-cat="plans" style="--r:1.473"><img src="gallery/plans-05-t.jpg" alt="Elevation with floor levels and parking" width="707" height="480" loading="lazy" decoding="async"><span>Elevation with floor levels and parking</span></a>
+      <a class="gi" href="gallery/site-08.jpg" data-cat="site" style="--r:0.750"><img src="gallery/site-08-t.jpg" alt="Carved ceiling and wall panels" width="360" height="480" loading="lazy" decoding="async"><span>Carved ceiling and wall panels</span></a>
+      <a class="gi" href="gallery/3d-11.jpg" data-cat="3d" style="--r:1.256"><img src="gallery/3d-11-t.jpg" alt="Brick house with timber gable details, 3D model" width="603" height="480" loading="lazy" decoding="async"><span>Brick house with timber gable details, 3D model</span></a>
+      <a class="gi" href="gallery/plans-06.jpg" data-cat="plans" style="--r:0.863"><img src="gallery/plans-06-t.jpg" alt="3D furnished floor plan" width="414" height="480" loading="lazy" decoding="async"><span>3D furnished floor plan</span></a>
+      <a class="gi" href="gallery/site-09.jpg" data-cat="site" style="--r:0.619"><img src="gallery/site-09-t.jpg" alt="Kitchen cabinets with stone counter" width="297" height="480" loading="lazy" decoding="async"><span>Kitchen cabinets with stone counter</span></a>
+      <a class="gi" href="gallery/3d-12.jpg" data-cat="3d" style="--r:1.598"><img src="gallery/3d-12-t.jpg" alt="Villa with arched windows and balconies, 3D model" width="767" height="480" loading="lazy" decoding="async"><span>Villa with arched windows and balconies, 3D model</span></a>
+      <a class="gi" href="gallery/interiors-04.jpg" data-cat="interiors" style="--r:1.096"><img src="gallery/interiors-04-t.jpg" alt="3D floor cut-away showing the room layout" width="526" height="480" loading="lazy" decoding="async"><span>3D floor cut-away showing the room layout</span></a>
+      <a class="gi" href="gallery/site-10.jpg" data-cat="site" style="--r:1.352"><img src="gallery/site-10-t.jpg" alt="Brick walls and roof framing under construction" width="649" height="480" loading="lazy" decoding="async"><span>Brick walls and roof framing under construction</span></a>
+      <a class="gi" href="gallery/3d-13.jpg" data-cat="3d" style="--r:1.308"><img src="gallery/3d-13-t.jpg" alt="Brick house with green-trimmed roof, 3D model" width="628" height="480" loading="lazy" decoding="async"><span>Brick house with green-trimmed roof, 3D model</span></a>
+      <a class="gi" href="gallery/plans-07.jpg" data-cat="plans" style="--r:1.173"><img src="gallery/plans-07-t.jpg" alt="Colour-coded floor plan with dimensions" width="563" height="480" loading="lazy" decoding="async"><span>Colour-coded floor plan with dimensions</span></a>
+      <a class="gi" href="gallery/site-11.jpg" data-cat="site" style="--r:0.875"><img src="gallery/site-11-t.jpg" alt="Carved ceiling with cove lighting" width="420" height="480" loading="lazy" decoding="async"><span>Carved ceiling with cove lighting</span></a>
+      <a class="gi" href="gallery/3d-14.jpg" data-cat="3d" style="--r:1.715"><img src="gallery/3d-14-t.jpg" alt="Building on a hill slope with retaining walls, 3D model" width="823" height="480" loading="lazy" decoding="async"><span>Building on a hill slope with retaining walls, 3D model</span></a>
+      <a class="gi" href="gallery/interiors-05.jpg" data-cat="interiors" style="--r:1.765"><img src="gallery/interiors-05-t.jpg" alt="Shop interior layout, 3D view" width="847" height="480" loading="lazy" decoding="async"><span>Shop interior layout, 3D view</span></a>
+      <a class="gi" href="gallery/site-12.jpg" data-cat="site" style="--r:1.333"><img src="gallery/site-12-t.jpg" alt="Wooden wall panelling being fitted" width="640" height="480" loading="lazy" decoding="async"><span>Wooden wall panelling being fitted</span></a>
+      <a class="gi" href="gallery/3d-15.jpg" data-cat="3d" style="--r:1.421"><img src="gallery/3d-15-t.jpg" alt="Brick house with deep roof overhangs, 3D model" width="682" height="480" loading="lazy" decoding="async"><span>Brick house with deep roof overhangs, 3D model</span></a>
+      <a class="gi" href="gallery/plans-08.jpg" data-cat="plans" style="--r:1.108"><img src="gallery/plans-08-t.jpg" alt="Furnished floor plan" width="532" height="480" loading="lazy" decoding="async"><span>Furnished floor plan</span></a>
+      <a class="gi" href="gallery/site-13.jpg" data-cat="site" style="--r:1.702"><img src="gallery/site-13-t.jpg" alt="Carved ceiling panel with timber surround" width="817" height="480" loading="lazy" decoding="async"><span>Carved ceiling panel with timber surround</span></a>
+      <a class="gi" href="gallery/3d-16.jpg" data-cat="3d" style="--r:1.658"><img src="gallery/3d-16-t.jpg" alt="Row of brick houses, 3D model" width="796" height="480" loading="lazy" decoding="async"><span>Row of brick houses, 3D model</span></a>
+      <a class="gi" href="gallery/plans-09.jpg" data-cat="plans" style="--r:1.077"><img src="gallery/plans-09-t.jpg" alt="Floor plan with room sizes and dimensions" width="517" height="480" loading="lazy" decoding="async"><span>Floor plan with room sizes and dimensions</span></a>
+      <a class="gi" href="gallery/site-14.jpg" data-cat="site" style="--r:1.777"><img src="gallery/site-14-t.jpg" alt="Painted geometric ceiling during installation" width="853" height="480" loading="lazy" decoding="async"><span>Painted geometric ceiling during installation</span></a>
+      <a class="gi" href="gallery/3d-17.jpg" data-cat="3d" style="--r:1.525"><img src="gallery/3d-17-t.jpg" alt="Two-storey brick house, 3D model" width="732" height="480" loading="lazy" decoding="async"><span>Two-storey brick house, 3D model</span></a>
+      <a class="gi" href="gallery/interiors-06.jpg" data-cat="interiors" style="--r:1.262"><img src="gallery/interiors-06-t.jpg" alt="Kitchen with breakfast counter, 3D view" width="606" height="480" loading="lazy" decoding="async"><span>Kitchen with breakfast counter, 3D view</span></a>
+      <a class="gi" href="gallery/site-15.jpg" data-cat="site" style="--r:1.333"><img src="gallery/site-15-t.jpg" alt="Wall panelling around the windows" width="640" height="480" loading="lazy" decoding="async"><span>Wall panelling around the windows</span></a>
+      <a class="gi" href="gallery/3d-18.jpg" data-cat="3d" style="--r:1.229"><img src="gallery/3d-18-t.jpg" alt="House stepped into a sloping site, 3D model" width="590" height="480" loading="lazy" decoding="async"><span>House stepped into a sloping site, 3D model</span></a>
+      <a class="gi" href="gallery/plans-10.jpg" data-cat="plans" style="--r:1.215"><img src="gallery/plans-10-t.jpg" alt="Colour floor plan with wall layout" width="583" height="480" loading="lazy" decoding="async"><span>Colour floor plan with wall layout</span></a>
+      <a class="gi" href="gallery/site-16.jpg" data-cat="site" style="--r:0.750"><img src="gallery/site-16-t.jpg" alt="Carved wooden ceiling" width="360" height="480" loading="lazy" decoding="async"><span>Carved wooden ceiling</span></a>
+      <a class="gi" href="gallery/plans-11.jpg" data-cat="plans" style="--r:1.192"><img src="gallery/plans-11-t.jpg" alt="Elevation drawing of a brick house" width="572" height="480" loading="lazy" decoding="async"><span>Elevation drawing of a brick house</span></a>
+      <a class="gi" href="gallery/site-17.jpg" data-cat="site" style="--r:1.775"><img src="gallery/site-17-t.jpg" alt="Carved wall panels being installed" width="852" height="480" loading="lazy" decoding="async"><span>Carved wall panels being installed</span></a>
+      <a class="gi" href="gallery/plans-12.jpg" data-cat="plans" style="--r:0.656"><img src="gallery/plans-12-t.jpg" alt="Door design detail" width="315" height="480" loading="lazy" decoding="async"><span>Door design detail</span></a>
+      <a class="gi" href="gallery/site-18.jpg" data-cat="site" style="--r:0.750"><img src="gallery/site-18-t.jpg" alt="Decorative gable panel" width="360" height="480" loading="lazy" decoding="async"><span>Decorative gable panel</span></a>
+      <a class="gi" href="gallery/plans-13.jpg" data-cat="plans" style="--r:1.141"><img src="gallery/plans-13-t.jpg" alt="Modular kitchen elevation" width="421" height="369" loading="lazy" decoding="async"><span>Modular kitchen elevation</span></a>
+      <a class="gi" href="gallery/plans-14.jpg" data-cat="plans" style="--r:1.685"><img src="gallery/plans-14-t.jpg" alt="Section drawing with levels" width="647" height="384" loading="lazy" decoding="async"><span>Section drawing with levels</span></a>
+    </div>
+    <!-- GALLERY:END -->
+  </div>
+</section>
+
+<dialog id="lb" aria-label="Photo viewer">
+  <figure>
+    <img id="lb-img" alt="">
+    <figcaption><span id="lb-cap"></span><span id="lb-n" class="lbn"></span></figcaption>
+  </figure>
+  <button type="button" class="lbb lbx" id="lb-x" aria-label="Close">&times;</button>
+  <button type="button" class="lbb lbp" id="lb-p" aria-label="Previous photo">&#8249;</button>
+  <button type="button" class="lbb lbq" id="lb-q" aria-label="Next photo">&#8250;</button>
+</dialog>
+
+<section class="band dark" id="permission">
+  <div class="wrap pgrid">
+    <div>
+      <h2>Building permission in 6 steps</h2>
+      <p class="lead">Applications are filed online through a Registered Technical Person. We handle every step for you, from your revenue papers to the issued permission.</p>
+      <ol class="six">
+        <li><div><h3>Your documents</h3><p>Fard / Jamabandi, Aks Shajra, owner ID and the other papers in the list.</p></div></li>
+        <li><div><h3>Survey and drawings</h3><p>Site survey and drawings as per the building bye-laws.</p></div></li>
+        <li><div><h3>Structural design</h3><p>Design and structural stability certificate by our engineer.</p></div></li>
+        <li><div><h3>Online filing</h3><p>We file your application and upload the drawings on the portal.</p></div></li>
+        <li><div><h3>Scrutiny and site check</h3><p>The authority checks the file and may inspect the site.</p></div></li>
+        <li><div><h3>Permission issued</h3><p>The permission is issued online. We follow up until it is.</p></div></li>
+      </ol>
+      <p class="small">Fees, timelines and conditions are set by the permitting authority, and approval is its decision. We never promise a fixed time.</p>
+    </div>
+    <aside class="card" aria-label="Documents checklist">
+      <h3>Documents you bring</h3>
+      <ul class="tick">
+        <li>Fard / Jamabandi (revenue record of ownership)</li>
+        <li>Aks Shajra (revenue map) with the plot marked</li>
+        <li>Registered sale deed or gift deed, if any</li>
+        <li>Mutation (Intiqal) copy</li>
+        <li>Aadhaar card of the owner(s)</li>
+        <li>Passport-size photographs of the owner(s)</li>
+        <li>NOCs, if the site needs them (roads, water body, heritage)</li>
+        <li>Any earlier permission or plan for the plot</li>
+      </ul>
+      <hr>
+      <h3>What Rukn prepares</h3>
+      <ul class="tick">
+        <li>Site survey and demarcation of the plot</li>
+        <li>Architectural drawings as per building bye-laws</li>
+        <li>Structural design and stability certificate</li>
+        <li>Online application, with drawings and documents uploaded</li>
+        <li>Follow-up with the authority until the permission is issued</li>
+      </ul>
+      <p class="small" style="margin:18px 0 0">Requirements change and vary by area. We confirm the exact list for your plot before filing.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="band alt" id="engineering">
+  <div class="wrap egrid">
+    <div>
+      <h2>Designed to resist earthquakes</h2>
+      <p class="lead">Kashmir is an active seismic region, and winter puts heavy snow on every roof. Each structure we sign is analysed and detailed by qualified structural engineers to Indian Standard codes, not thumb rules.</p>
+      <dl class="codes">
+        <div><dt>IS 456</dt><dd>Plain and reinforced concrete: slabs, beams, columns and footings.</dd></div>
+        <div><dt>IS 1893</dt><dd>Criteria for earthquake-resistant design of structures.</dd></div>
+        <div><dt>IS 13920</dt><dd>Ductile detailing, so RCC frames bend instead of failing suddenly.</dd></div>
+        <div><dt>IS 875</dt><dd>Design loads, including snow and wind on roofs.</dd></div>
+      </dl>
+    </div>
+    <div>
+      <svg class="frame" viewBox="0 0 440 330" role="img" aria-label="Line drawing of a two-storey reinforced concrete frame on isolated footings">
+        <path d="M60 80 300 80 370 35 130 35Z" fill="#C8602A" opacity=".13"/>
+        <g stroke="#C8602A" stroke-width="2" fill="none" stroke-linecap="round">
+          <path d="M130 255V35M250 255V35M370 255V35M130 145H370M130 35H370" opacity=".5"/>
+          <path d="M60 300V80M180 300V80M300 300V80M60 190H300M60 80H300M60 190 130 145M180 190 250 145M300 190 370 145M60 80 130 35M180 80 250 35M300 80 370 35"/>
+          <path d="M60 300H300M60 300 130 255M300 300 370 255" stroke-dasharray="6 5" opacity=".6"/>
+        </g>
+        <g fill="none" stroke="#C8602A" stroke-width="2"><rect x="44" y="300" width="32" height="10"/><rect x="164" y="300" width="32" height="10"/><rect x="284" y="300" width="32" height="10"/></g>
+        <circle cx="180" cy="190" r="7" fill="#C8602A"/>
+        <path d="M16 324C40 316 52 316 76 324S112 332 136 324 172 316 196 324 232 332 256 324 292 316 316 324 352 332 376 324 412 316 436 324" stroke="var(--mute)" stroke-width="1.5" fill="none"/>
+        <text x="190" y="214">Beam-column joint</text>
+      </svg>
+      <h3>Structural drawings you receive</h3>
+      <ul class="tick dwg" style="margin-top:10px">
+        <li>Foundation plan and footing details</li>
+        <li>Column layout and schedule</li>
+        <li>Beam and slab reinforcement</li>
+        <li>Staircase and lintel details</li>
+        <li>Bar bending schedule</li>
+        <li>Structural stability certificate</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="process">
+  <div class="wrap">
+    <h2>Your building, step by step</h2>
+    <p class="lead mute">One team from the first call to the day you move in.</p>
+    <ol class="track">
+      <li><i class="ic" data-i="call"></i><h3>Call or WhatsApp</h3><p>Tell us about your plot and plans.</p></li>
+      <li><i class="ic" data-i="location"></i><h3>Site visit</h3><p>We visit, measure and study the site.</p></li>
+      <li><i class="ic" data-i="land-survey"></i><h3>Survey</h3><p>Plot survey, with the area in Kanal and Marla.</p></li>
+      <li><i class="ic" data-i="architecture"></i><h3>Design</h3><p>Plans, elevations and 3D views you approve.</p></li>
+      <li><i class="ic" data-i="structural-design"></i><h3>Structure</h3><p>Earthquake-resistant design and drawings.</p></li>
+      <li><i class="ic" data-i="building-permission"></i><h3>Permission</h3><p>Online building permission through our RTP.</p></li>
+      <li><i class="ic" data-i="construction"></i><h3>Build</h3><p>Construction or supervision, stage by stage.</p></li>
+      <li><i class="ic" data-i="handover"></i><h3>Handover</h3><p>Your building, ready to use.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band alt" id="about">
+  <div class="wrap agrid">
+    <div>
+      <h2>Rukn means pillar</h2>
+      <p class="lead">Rukn Engineering Consultants Private Limited is a Kashmir-based firm of structural engineers and designers. We take a building from land survey and building permission, through architecture and earthquake-resistant structural design, to construction and handover.</p>
+      <div class="pillar">
+        <svg viewBox="30 30 132 208" aria-hidden="true"><path transform="matrix(1,0,0,-1,0,267.2)" d="M134.8662 196.9804H56.70143V113.1406L64.41083 119.6936V189.8599H74.31526V115.5846L56.70143 100.6129V70.09651L99.63849 33.6V189.8599H109.5429V49.96641L134.8662 71.49116V81.6151L117.2523 66.64334V79.5191L134.8662 94.49086ZM74.31526 104.8771V65.56456L64.41083 73.98333V96.45837ZM117.2523 189.8599V90.2266L127.1568 98.64537V189.8599ZM82.02466 189.8599V59.01157L91.92909 50.5928V189.8599ZM33.6 233.6H157.9676V226.4795H33.6ZM45.00349 221.3935H146.5641L142.5488 214.273H49.0188ZM52.68612 209.1869H138.8815L134.8662 202.0664H56.70143Z" fill="#C8602A" fill-rule="evenodd"/></svg>
+        <p>A pillar is the support a structure stands on. Our mark is a classical column whose base turns into a strong, modern shaft: tradition and engineering in one shape.</p>
+      </div>
+    </div>
+    <div class="team">
+      <article class="eng"><div class="mono" aria-hidden="true">JW</div><div><h3>Er. Mohmmad Junaid Wani</h3><p>Structural Engineer<br>Registered Technical Person, J&amp;K</p></div></article>
+      <article class="eng"><div class="mono" aria-hidden="true">BL</div><div><h3>Er. Bilal Ahmad Lone</h3><p>Structural Engineer</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="band dark" id="areas">
+  <div class="wrap">
+    <h2>Working across Jammu &amp; Kashmir</h2>
+    <p class="lead">Our office is in Pampore. We visit sites in both divisions, and drawings, permission files, estimates and reports can be handled online wherever you are.</p>
+    <div class="ar">
+      <div><h3>Kashmir division</h3><ul class="dist">
+        <li class="home">Pulwama (office, Pampore)</li><li>Srinagar</li><li>Budgam</li><li>Anantnag</li><li>Kulgam</li><li>Shopian</li><li>Ganderbal</li><li>Baramulla</li><li>Bandipora</li><li>Kupwara</li>
+      </ul></div>
+      <div><h3>Jammu division</h3><ul class="dist">
+        <li>Jammu</li><li>Samba</li><li>Kathua</li><li>Udhampur</li><li>Reasi</li><li>Rajouri</li><li>Poonch</li><li>Ramban</li><li>Doda</li><li>Kishtwar</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="faq">
+  <div class="wrap fgrid">
+    <div><h2>Questions we hear often</h2><p class="mute">Anything else? Call or WhatsApp us and ask.</p></div>
+    <div>
+      <details><summary>Can I hire you for just one service?</summary><p>Yes. Many clients come only for permission drawings, a 3D elevation, a structural design or a BOQ. Others hand us the whole job, from survey to handover. You choose.</p></details>
+      <details><summary>Do you work outside Pampore?</summary><p>Yes, across Jammu &amp; Kashmir. We visit sites in both divisions, and much of the work, such as drawings, permission files, estimates and reports, moves online, so distance is rarely a problem.</p></details>
+      <details><summary>How long does building permission take?</summary><p>It depends on the authority, the area and the file, so we never promise a fixed time. What we control is a complete, correct application and steady follow-up until the permission is issued.</p></details>
+      <details><summary>What is a BOQ, and why do I need one?</summary><p>A bill of quantities lists every item of work, from excavation, concrete and steel to brickwork and plaster, with its quantity and rate. With it you can budget properly, compare contractor quotes on equal terms and check bills as work goes on.</p></details>
+      <details><summary>What is a DPR?</summary><p>A detailed project report sets out a project's design, quantities, cost, schedule and justification. Banks, government departments and schemes usually ask for one before they fund or sanction a building or civil work.</p></details>
+      <details><summary>What does a structural stability certificate confirm?</summary><p>That a qualified structural engineer has checked the building's structure for the loads it must carry, including earthquake and snow. Authorities ask for it with many permission files, and owners also get one for existing buildings.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band dark" id="contact">
+  <div class="wrap cgrid">
+    <div>
+      <h2>Tell us about your plot</h2>
+      <p class="lead">Call or WhatsApp with your location and what you plan to build. We will tell you what is needed and what it involves.</p>
+      <a class="phone" href="tel:+918899881007">+91 88998 81007</a>
+      <a class="phone" href="tel:+918899882007">+91 88998 82007</a>
+      <ul class="cl">
+        <li><i class="ic" data-i="email"></i><a href="mailto:ruknconsultants@gmail.com">ruknconsultants@gmail.com</a></li>
+        <li><i class="ic" data-i="location"></i><span>Mir’s Town Inn Mall, Frestabal, Pampore, Jammu &amp; Kashmir 192121<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Mir%27s%20Town%20Inn%20Mall%2C%20Frestabal%2C%20Pampore" target="_blank" rel="noopener">Open in Google Maps</a></span></li>
+      </ul>
+    </div>
+    <form id="enq" class="card" novalidate>
+      <h3>Send an enquiry</h3>
+      <label for="f-name">Your name<input id="f-name" name="name" autocomplete="name"></label>
+      <label for="f-phone">Phone<input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel"></label>
+      <label for="f-district">District<select id="f-district" name="district">
+        <option value="">Choose…</option>
+        <optgroup label="Kashmir division"><option>Pulwama</option><option>Srinagar</option><option>Budgam</option><option>Anantnag</option><option>Kulgam</option><option>Shopian</option><option>Ganderbal</option><option>Baramulla</option><option>Bandipora</option><option>Kupwara</option></optgroup>
+        <optgroup label="Jammu division"><option>Jammu</option><option>Samba</option><option>Kathua</option><option>Udhampur</option><option>Reasi</option><option>Rajouri</option><option>Poonch</option><option>Ramban</option><option>Doda</option><option>Kishtwar</option></optgroup>
+      </select></label>
+      <label for="f-service">Service<select id="f-service" name="service">
+        <option value="">Choose…</option>
+        <option>Building permission</option><option>Building plans</option><option>3D elevation</option><option>Interior design</option><option>Structural design</option><option>Stability certificate</option><option>BOQ and estimate</option><option>DPR</option><option>Land survey</option><option>Construction</option><option>Supervision</option><option>Complete package</option>
+      </select></label>
+      <label for="f-plot" class="full">Plot size, if known<input id="f-plot" name="plot" placeholder="For example 10 Marla"></label>
+      <label for="f-msg" class="full">What do you plan to build?<textarea id="f-msg" name="message" placeholder="For example a two-storey house with a shop on the ground floor"></textarea></label>
+      <div class="acts full">
+        <a id="wa" class="btn cu" href="https://wa.me/918899881007" target="_blank" rel="noopener"><i class="ic" data-i="message"></i>Send on WhatsApp</a>
+        <a id="mail" class="btn ghost" href="mailto:ruknconsultants@gmail.com"><i class="ic" data-i="email"></i>Email instead</a>
+      </div>
+      <p class="small full" style="margin:0">WhatsApp or your email app opens with this message filled in. Nothing is sent until you press send there.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <img src="assets/logo-reverse.svg" alt="Rukn Engineering Consultants Private Limited" width="145" height="56">
+    <nav aria-label="Footer"><a href="#services">Services</a><a href="#work">Our work</a><a href="#permission">Building permission</a><a href="#engineering">Engineering</a><a href="#process">How we work</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+    <p class="legal" style="margin:0">© 2026 Rukn Engineering Consultants Private Limited · Design, engineer, build · Pampore, Jammu &amp; Kashmir</p>
+  </div>
+</footer>
+
+<a class="btn cu fab" href="https://wa.me/918899881007?text=Hello%20Rukn%20Engineering%20Consultants%2C%20I%20would%20like%20to%20discuss%20a%20building%20project." target="_blank" rel="noopener" aria-label="WhatsApp Rukn Engineering Consultants"><i class="ic" data-i="message"></i>WhatsApp</a>
+
+<script>
+// Rukn brand icons (24-unit grid, two-colour). --i1 = drawing colour, --i2 = copper detail.
+window.ICONS = {
+  "homes": "<g stroke=\"var(--i1)\"><path d=\"M3 11 12 3.5 21 11M5.5 9V20.5H18.5V9\"/></g><g stroke=\"var(--i2)\"><rect x=\"10\" y=\"14\" width=\"4\" height=\"6.5\"/></g>",
+  "offices": "<g stroke=\"var(--i1)\"><rect x=\"5\" y=\"2.5\" width=\"14\" height=\"19\"/><path d=\"M8.5 6.5H10.5M13.5 6.5H15.5M8.5 10H10.5M13.5 10H15.5M8.5 13.5H10.5M13.5 13.5H15.5M3 21.5H21\"/></g><g stroke=\"var(--i2)\"><rect x=\"10.5\" y=\"17\" width=\"3\" height=\"4.5\"/></g>",
+  "shops": "<g stroke=\"var(--i1)\"><path d=\"M3 8.5 5 3.5H19L21 8.5M3 8.5A3 2.6 0 0 0 9 8.5 3 2.6 0 0 0 15 8.5 3 2.6 0 0 0 21 8.5M4.5 10.5V20.5H19.5V10.5\"/><rect x=\"13\" y=\"13\" width=\"4\" height=\"4\"/></g><g stroke=\"var(--i2)\"><rect x=\"7\" y=\"14\" width=\"4\" height=\"6.5\"/></g>",
+  "area": "<g stroke=\"var(--i1)\"><rect x=\"7\" y=\"3\" width=\"14\" height=\"14\"/></g><g stroke=\"var(--i2)\"><path d=\"M3.5 3V17M2.5 3H4.5M2.5 17H4.5M7 20.5H21M7 19.5V21.5M21 19.5V21.5\"/></g>",
+  "call": "<g stroke=\"var(--i1)\"><path d=\"M6.5 3.5H9L10.6 7.6 8.6 9.1C9.6 11.6 12.4 14.4 14.9 15.4L16.4 13.4 20.5 15V17.5C20.5 19.2 19.2 20.5 17.5 20.5 10 20.1 3.9 14 3.5 6.5 3.5 4.8 4.8 3.5 6.5 3.5Z\"/></g><g stroke=\"var(--i2)\"><path d=\"M14.5 3.5A6 6 0 0 1 20.5 9.5M14.5 7A2.5 2.5 0 0 1 17 9.5\"/></g>",
+  "date": "<g stroke=\"var(--i1)\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M3 9.5H21M8 3V7M16 3V7\"/></g><g stroke=\"var(--i2)\"><rect x=\"7\" y=\"12.5\" width=\"3.5\" height=\"3\" rx=\"0.5\" fill=\"var(--i2)\"/></g>",
+  "email": "<g stroke=\"var(--i1)\"><rect x=\"2.5\" y=\"5\" width=\"19\" height=\"14\" rx=\"1.8\"/></g><g stroke=\"var(--i2)\"><path d=\"M3 6.2 12 13 21 6.2\"/></g>",
+  "fees": "<g stroke=\"var(--i1)\"><circle cx=\"12\" cy=\"12\" r=\"9.5\"/></g><g stroke=\"var(--i2)\"><path d=\"M8.5 7H15.5M8.5 10H15.5M8.5 7H11C13.6 7 13.6 13 11 13H8.5L14 17.5\"/></g>",
+  "handover": "<g stroke=\"var(--i1)\"><circle cx=\"8\" cy=\"15.5\" r=\"4.5\"/><path d=\"M11.2 12.3 20.5 3\"/></g><g stroke=\"var(--i2)\"><path d=\"M17.3 6.2 19.8 8.7M14.8 8.7 16.8 10.7\"/></g>",
+  "location": "<g stroke=\"var(--i1)\"><path d=\"M12 21.5C12 21.5 4.5 14.8 4.5 9.5A7.5 7.5 0 0 1 19.5 9.5C19.5 14.8 12 21.5 12 21.5Z\"/></g><g stroke=\"var(--i2)\"><circle cx=\"12\" cy=\"9.5\" r=\"2.6\"/></g>",
+  "message": "<g stroke=\"var(--i1)\"><path d=\"M4 5H20A1.5 1.5 0 0 1 21.5 6.5V15.5A1.5 1.5 0 0 1 20 17H10L5.5 20.5V17H4A1.5 1.5 0 0 1 2.5 15.5V6.5A1.5 1.5 0 0 1 4 5Z\"/></g><g stroke=\"var(--i2)\"><circle cx=\"8\" cy=\"11\" r=\"1.05\" fill=\"var(--i2)\" stroke=\"none\"/><circle cx=\"12\" cy=\"11\" r=\"1.05\" fill=\"var(--i2)\" stroke=\"none\"/><circle cx=\"16\" cy=\"11\" r=\"1.05\" fill=\"var(--i2)\" stroke=\"none\"/></g>",
+  "time": "<g stroke=\"var(--i1)\"><circle cx=\"12\" cy=\"12\" r=\"9.5\"/></g><g stroke=\"var(--i2)\"><path d=\"M12 6.5V12L15.5 14\"/></g>",
+  "website": "<g stroke=\"var(--i1)\"><circle cx=\"12\" cy=\"12\" r=\"9.5\"/><path d=\"M2.5 12H21.5\"/></g><g stroke=\"var(--i2)\"><path d=\"M12 2.5C9 5.5 8 8.5 8 12S9 18.5 12 21.5C15 18.5 16 15.5 16 12S15 5.5 12 2.5Z\"/></g>",
+  "engineer": "<g stroke=\"var(--i1)\"><circle cx=\"12\" cy=\"10.5\" r=\"3.6\"/><path d=\"M4.5 21.5A7.5 6.5 0 0 1 19.5 21.5M12 15.5V21.5\"/></g><g stroke=\"var(--i2)\"><path d=\"M7.6 8A4.4 4.4 0 0 1 16.4 8Z\" fill=\"var(--i2)\"/><path d=\"M6.3 8H17.7M9.5 17.5 12 15.5 14.5 17.5\"/></g>",
+  "id-card": "<g stroke=\"var(--i1)\"><rect x=\"3\" y=\"5.5\" width=\"18\" height=\"14\" rx=\"2\"/><circle cx=\"8.5\" cy=\"11.5\" r=\"2\"/><path d=\"M5.5 16.5A3 3 0 0 1 11.5 16.5M14 10.5H18M14 14H17\"/></g><g stroke=\"var(--i2)\"><path d=\"M9.5 3.5H14.5V7H9.5Z\"/></g>",
+  "3d-views": "<g stroke=\"var(--i1)\"><path d=\"M12 2.5 20.5 7.25V16.75L12 21.5 3.5 16.75V7.25Z\"/><path d=\"M3.5 7.25 12 12 20.5 7.25\"/></g><g stroke=\"var(--i2)\"><path d=\"M12 12V21.5\"/></g>",
+  "architecture": "<g stroke=\"var(--i1)\"><circle cx=\"12\" cy=\"5\" r=\"2\"/><path d=\"M12 1.8V3M11 6.8 5.5 21M13 6.8 18.5 21\"/></g><g stroke=\"var(--i2)\"><path d=\"M7.6 15.5Q12 17.7 16.4 15.5\"/></g>",
+  "building-permission": "<g stroke=\"var(--i1)\"><path d=\"M5.5 2.5H14L18.5 7V21.5H5.5Z\"/><path d=\"M14 2.5V7H18.5M8.5 10.5H15.5M8.5 13.5H12.5\"/></g><g stroke=\"var(--i2)\"><circle cx=\"14.6\" cy=\"17.4\" r=\"3.3\"/><path d=\"M13.2 17.5 14.2 18.5 16.1 16.5\"/></g>",
+  "construction": "<g stroke=\"var(--i1)\"><path d=\"M7 21.5V6M9.5 21.5V6M7 9 9.5 12 7 15 9.5 18 7 21.5M3 6H21M8.25 2.5 3 6M8.25 2.5 21 6M8.25 2.5V6M4.5 21.5H12\"/></g><g stroke=\"var(--i2)\"><path d=\"M17.5 6V10.5\"/><rect x=\"15.5\" y=\"10.5\" width=\"4\" height=\"3.2\" rx=\"0.5\"/></g>",
+  "contour-survey": "<g stroke=\"var(--i1)\"><path d=\"M3 7C6 4.5 9 9.5 12 7S18 4.5 21 7M3 12C6 9.5 9 14.5 12 12S18 9.5 21 12\"/></g><g stroke=\"var(--i2)\"><path d=\"M3 17C6 14.5 9 19.5 12 17S18 14.5 21 17\"/></g>",
+  "demarcation": "<g stroke=\"var(--i1)\"><path d=\"M7 21.5V3M17.5 21.5V15\"/><path d=\"M3 21.5H21\" stroke-dasharray=\"2 2.6\"/></g><g stroke=\"var(--i2)\"><path d=\"M7 3.5 15 6.2 7 9Z\" fill=\"var(--i2)\"/></g>",
+  "earthquake-design": "<g stroke=\"var(--i1)\"><path d=\"M7 15.5V3.5H17V15.5M10 7H11M13 7H14M10 10.5H11M13 10.5H14\"/></g><g stroke=\"var(--i2)\"><path d=\"M2 19H6L7.5 16 9.5 21.5 11.5 16.5 13 20 14.5 17.5H22\"/></g>",
+  "estimates-and-boq": "<g stroke=\"var(--i1)\"><rect x=\"5\" y=\"2.5\" width=\"14\" height=\"19\" rx=\"2\"/><circle cx=\"9\" cy=\"12.5\" r=\"0.85\" fill=\"var(--i1)\" stroke=\"none\"/><circle cx=\"12\" cy=\"12.5\" r=\"0.85\" fill=\"var(--i1)\" stroke=\"none\"/><circle cx=\"15\" cy=\"12.5\" r=\"0.85\" fill=\"var(--i1)\" stroke=\"none\"/><circle cx=\"9\" cy=\"15.5\" r=\"0.85\" fill=\"var(--i1)\" stroke=\"none\"/><circle cx=\"12\" cy=\"15.5\" r=\"0.85\" fill=\"var(--i1)\" stroke=\"none\"/><circle cx=\"15\" cy=\"15.5\" r=\"0.85\" fill=\"var(--i1)\" stroke=\"none\"/><circle cx=\"9\" cy=\"18.5\" r=\"0.85\" fill=\"var(--i1)\" stroke=\"none\"/><circle cx=\"12\" cy=\"18.5\" r=\"0.85\" fill=\"var(--i1)\" stroke=\"none\"/><circle cx=\"15\" cy=\"18.5\" r=\"0.85\" fill=\"var(--i1)\" stroke=\"none\"/></g><g stroke=\"var(--i2)\"><rect x=\"8\" y=\"5.5\" width=\"8\" height=\"3.5\" rx=\"0.6\"/></g>",
+  "interiors": "<g stroke=\"var(--i1)\"><path d=\"M5.5 12V9.5A2 2 0 0 1 7.5 7.5H16.5A2 2 0 0 1 18.5 9.5V12\"/><path d=\"M3 13A1.5 1.5 0 0 1 6 13V14.5H18V13A1.5 1.5 0 0 1 21 13V18.5H3Z\"/><path d=\"M5 18.5V20.5M19 18.5V20.5\"/></g><g stroke=\"var(--i2)\"><path d=\"M12 7.5V14.5\"/></g>",
+  "land-survey": "<g stroke=\"var(--i1)\"><rect x=\"8\" y=\"2.5\" width=\"8\" height=\"6.5\" rx=\"1.2\"/><path d=\"M12 9V11.5M10 11.5H14M12 11.5 5.5 21.5M12 11.5 18.5 21.5M12 11.5V21.5\"/></g><g stroke=\"var(--i2)\"><circle cx=\"12\" cy=\"5.75\" r=\"1.5\"/></g>",
+  "landscape": "<g stroke=\"var(--i1)\"><path d=\"M8 14H16A4 4 0 0 0 17.2 6.3A5 5 0 0 0 7.6 6.6A4 4 0 0 0 8 14Z\"/><path d=\"M12 14V20.5M12 17 14 15\"/></g><g stroke=\"var(--i2)\"><path d=\"M3 20.5H21M4 20.5A2.5 2.5 0 0 1 9 20.5M15 20.5A2.5 2.5 0 0 1 20 20.5\"/></g>",
+  "soil-testing": "<g stroke=\"var(--i1)\"><path d=\"M8 3H16M12 3V15.5M10.5 15.5 12 19 13.5 15.5Z\"/></g><g stroke=\"var(--i2)\"><path d=\"M3 11H9.5M14.5 11H21M3 15H9.5M14.5 15H21M3 19H10M14 19H21\"/></g>",
+  "structural-design": "<g stroke=\"var(--i1)\"><path d=\"M4 20V4M12 20V4M20 20V4M4 4H20M4 12.3H20\"/></g><g stroke=\"var(--i2)\"><path d=\"M2.3 21H5.7M10.3 21H13.7M18.3 21H21.7\" stroke-width=\"2.4\"/></g>",
+  "supervision-and-quality": "<g stroke=\"var(--i1)\"><rect x=\"5\" y=\"4\" width=\"14\" height=\"17.5\" rx=\"2\"/><rect x=\"9\" y=\"2.5\" width=\"6\" height=\"3\" rx=\"1\"/><path d=\"M13.5 12H16M8 16.5H16\"/></g><g stroke=\"var(--i2)\"><path d=\"M8 12 9.6 13.6 12 11\"/></g>"
+};
+</script>
+<script>
+{
+  const icons = window.ICONS || {};
+  for (const el of document.querySelectorAll('[data-i]')) {
+    const inner = icons[el.dataset.i];
+    if (inner) el.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + inner + '</svg>';
+  }
+
+  const $ = id => document.getElementById(id);
+  const val = id => $(id).value.trim();
+  const form = $('enq');
+
+  const message = () => {
+    const rows = [
+      ['Name', val('f-name')], ['Phone', val('f-phone')], ['District', val('f-district')],
+      ['Service', val('f-service')], ['Plot size', val('f-plot')]
+    ].filter(r => r[1]).map(r => r[0] + ': ' + r[1]);
+    const plan = val('f-msg');
+    return ['Hello Rukn Engineering Consultants,', ...rows, plan ? 'About the project: ' + plan : 'I would like to discuss a building project.'].join('\n');
+  };
+
+  const update = () => {
+    const text = message();
+    $('wa').href = 'https://wa.me/918899881007?text=' + encodeURIComponent(text);
+    const subject = 'Enquiry' + (val('f-service') ? ': ' + val('f-service') : '') + (val('f-district') ? ', ' + val('f-district') : '');
+    $('mail').href = 'mailto:ruknconsultants@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(text);
+  };
+
+  form.addEventListener('input', update);
+  form.addEventListener('change', update);
+  form.addEventListener('submit', e => { e.preventDefault(); $('wa').click(); });
+  update();
+
+  // gallery: filters and full-size viewer
+  const grid = $('ggrid'), lb = $('lb'), lbImg = $('lb-img');
+  const items = grid ? [...grid.querySelectorAll('.gi')] : [];
+  let shown = items, at = 0;
+  for (const b of document.querySelectorAll('.gf')) b.addEventListener('click', () => {
+    for (const x of document.querySelectorAll('.gf')) x.setAttribute('aria-pressed', x === b);
+    const f = b.dataset.f;
+    for (const it of items) it.hidden = f !== 'all' && it.dataset.cat !== f;
+    shown = items.filter(it => !it.hidden);
+  });
+  const full = it => it.querySelector('img').src.replace(/-t\.jpg$/, '.jpg');
+  const show = i => {
+    at = (i + shown.length) % shown.length;
+    const it = shown[at], cap = it.querySelector('span').textContent;
+    lbImg.src = full(it); lbImg.alt = cap;
+    $('lb-cap').textContent = cap; $('lb-n').textContent = (at + 1) + ' / ' + shown.length;
+    const next = shown[(at + 1) % shown.length]; if (next) new Image().src = full(next);
+  };
+  const open = it => {
+    show(shown.indexOf(it));
+    if (lb.showModal) lb.showModal(); else lb.setAttribute('open', '');
+  };
+  for (const it of items) it.addEventListener('click', e => { e.preventDefault(); open(it); });
+  $('lb-x').addEventListener('click', () => lb.close());
+  $('lb-p').addEventListener('click', () => show(at - 1));
+  $('lb-q').addEventListener('click', () => show(at + 1));
+  let swiped = false;
+  lb.addEventListener('click', e => { if (swiped) { swiped = false; return; } if (e.target === lb || e.target.tagName === 'FIGURE') lb.close(); });
+  lb.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') show(at - 1); if (e.key === 'ArrowRight') show(at + 1); });
+  let x0 = null;
+  lb.addEventListener('pointerdown', e => { x0 = e.clientX; });
+  lb.addEventListener('pointerup', e => { if (x0 !== null && Math.abs(e.clientX - x0) > 50) { swiped = true; show(at + (e.clientX < x0 ? 1 : -1)); } x0 = null; });
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

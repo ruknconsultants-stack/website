@@ -1,0 +1,4 @@
+# Originals waiting to be added (only the instructions are published)
+photos-to-add/*
+!photos-to-add/READ-ME.txt
+__pycache__/
