@@ -19,9 +19,14 @@
 {"@context":"https://schema.org","@type":"ProfessionalService",
  "name":"Rukn Engineering Consultants Private Limited","alternateName":"Rukn Engineering Consultants",
  "description":"Building permission, building plans, 3D elevations, interiors, structural design, BOQ, DPR, survey, construction and supervision across Jammu and Kashmir.",
+ "url":"https://ruknconsultants.com","image":"https://ruknconsultants.com/assets/icon-512.png","logo":"https://ruknconsultants.com/assets/icon-512.png",
  "telephone":"+91 88998 81007","email":"ruknconsultants@gmail.com",
  "address":{"@type":"PostalAddress","streetAddress":"Mir's Town Inn Mall, Frestabal","addressLocality":"Pampore","addressRegion":"Jammu and Kashmir","postalCode":"192121","addressCountry":"IN"},
  "areaServed":"Jammu and Kashmir",
+ "geo":{"@type":"GeoCoordinates","latitude":34.0232345,"longitude":74.9091849},
+ "hasMap":"https://www.google.com/maps?cid=6243279067804528285",
+ "openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"09:00","closes":"19:00"}],
+ "sameAs":["https://www.google.com/maps?cid=6243279067804528285","https://www.facebook.com/rukn.engineering.consultants/","https://www.instagram.com/rukn.engineering.consultants/","https://in.linkedin.com/company/rukn-engineering-consultants-pvt-ltd"],
  "contactPoint":[{"@type":"ContactPoint","telephone":"+91 88998 81007","contactType":"customer service"},{"@type":"ContactPoint","telephone":"+91 88998 82007","contactType":"customer service"}]}
 </script>
 <style>
@@ -210,6 +215,10 @@ input:focus,select:focus,textarea:focus{border-color:#E58450;outline:2px solid #
 .acts{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 @media(max-width:860px){.cgrid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){form{grid-template-columns:minmax(0,1fr)}}
+.gfind{margin-top:clamp(32px,5vw,56px)}
+.gmap{border-radius:12px;overflow:hidden;border:1px solid #2A435C;line-height:0}
+.gmap iframe{width:100%;height:clamp(240px,38vw,380px);border:0;display:block}
+.gacts{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
 
 /* footer */
 .foot{background:var(--deep);color:#A9B9C7;padding:44px max(5vw,16px) 88px}
@@ -583,7 +592,8 @@ input:focus,select:focus,textarea:focus{border-color:#E58450;outline:2px solid #
       <a class="phone" href="tel:+918899882007">+91 88998 82007</a>
       <ul class="cl">
         <li><i class="ic" data-i="email"></i><a href="mailto:ruknconsultants@gmail.com">ruknconsultants@gmail.com</a></li>
-        <li><i class="ic" data-i="location"></i><span>Mir’s Town Inn Mall, Frestabal, Pampore, Jammu &amp; Kashmir 192121<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Mir%27s%20Town%20Inn%20Mall%2C%20Frestabal%2C%20Pampore" target="_blank" rel="noopener">Open in Google Maps</a></span></li>
+        <li><i class="ic" data-i="location"></i><span>Mir’s Town Inn Mall, Frestabal, Pampore, Jammu &amp; Kashmir 192121<br><a href="https://www.google.com/maps?cid=6243279067804528285" target="_blank" rel="noopener">View on Google Maps</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=34.0232345,74.9091849" target="_blank" rel="noopener">Get directions</a></span></li>
+        <li><i class="ic" data-i="message"></i><span>Follow us on <a href="https://www.facebook.com/rukn.engineering.consultants/" target="_blank" rel="noopener">Facebook</a>, <a href="https://www.instagram.com/rukn.engineering.consultants/" target="_blank" rel="noopener">Instagram</a> and <a href="https://in.linkedin.com/company/rukn-engineering-consultants-pvt-ltd" target="_blank" rel="noopener">LinkedIn</a></span></li>
       </ul>
     </div>
     <form id="enq" class="card" novalidate>
@@ -607,6 +617,14 @@ input:focus,select:focus,textarea:focus{border-color:#E58450;outline:2px solid #
       </div>
       <p class="small full" style="margin:0">WhatsApp or your email app opens with this message filled in. Nothing is sent until you press send there.</p>
     </form>
+  </div>
+  <div class="wrap gfind">
+    <div class="gmap"><iframe title="Rukn Engineering Consultants on Google Maps" src="https://maps.google.com/maps?q=Rukn%20Engineering%20Consultants%2C%20Frestabal%2C%20Pampore&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+    <div class="gacts">
+      <a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=34.0232345,74.9091849" target="_blank" rel="noopener"><i class="ic" data-i="location"></i>Get directions</a>
+      <a class="btn ghost" href="https://www.google.com/maps?cid=6243279067804528285" target="_blank" rel="noopener">Read our Google reviews</a>
+      <a class="btn cu" href="https://g.page/r/CeplTOzMDT6mEBM/review" target="_blank" rel="noopener"><i class="ic" data-i="message"></i>Leave a Google review</a>
+    </div>
   </div>
 </section>
 </main>
