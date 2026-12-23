@@ -1,394 +1,310 @@
 [
  {
-  "file": "3d-01",
-  "cat": "3d",
-  "caption": "Multi-storey brick building on a sloping site, night render",
-  "w": 517,
+  "file": "completed-01",
+  "cat": "completed",
+  "caption": "Completed family home with landscaped garden",
+  "w": 222,
   "h": 480
  },
  {
-  "file": "site-01",
-  "cat": "site",
-  "caption": "Carved wooden ceiling and wall panelling",
-  "w": 388,
+  "file": "completed-02",
+  "cat": "completed",
+  "caption": "White-rendered home with lawn",
+  "w": 222,
   "h": 480
  },
  {
-  "file": "3d-02",
-  "cat": "3d",
-  "caption": "Brick villa with a central gable, night render",
-  "w": 520,
+  "file": "completed-03",
+  "cat": "completed",
+  "caption": "Traditional Kashmiri home, completed",
+  "w": 222,
   "h": 480
  },
  {
-  "file": "plans-01",
-  "cat": "plans",
-  "caption": "Rendered ground floor plan with Rukn title block",
-  "w": 536,
+  "file": "completed-04",
+  "cat": "completed",
+  "caption": "Brick-and-stone home with gabled roof",
+  "w": 222,
   "h": 480
  },
  {
-  "file": "site-02",
-  "cat": "site",
-  "caption": "Coffered ceiling with carved panels",
+  "file": "completed-05",
+  "cat": "completed",
+  "caption": "Completed residence with garden",
   "w": 640,
   "h": 480
  },
  {
-  "file": "3d-03",
-  "cat": "3d",
-  "caption": "Mosque with dome and minarets, 3D model",
-  "w": 617,
+  "file": "completed-06",
+  "cat": "completed",
+  "caption": "Home with arched-window detailing",
+  "w": 222,
+  "h": 480
+ },
+ {
+  "file": "completed-07",
+  "cat": "completed",
+  "caption": "Multi-storey family home",
+  "w": 222,
+  "h": 480
+ },
+ {
+  "file": "completed-08",
+  "cat": "completed",
+  "caption": "Finished home with front garden",
+  "w": 1000,
+  "h": 463
+ },
+ {
+  "file": "construction-01",
+  "cat": "construction",
+  "caption": "Large brick residence under construction",
+  "w": 1000,
+  "h": 463
+ },
+ {
+  "file": "construction-02",
+  "cat": "construction",
+  "caption": "Timber-gabled brick home in progress",
+  "w": 222,
+  "h": 480
+ },
+ {
+  "file": "construction-03",
+  "cat": "construction",
+  "caption": "Terrace of gabled homes under construction",
+  "w": 222,
+  "h": 480
+ },
+ {
+  "file": "construction-04",
+  "cat": "construction",
+  "caption": "Brick home with corner tower, nearing completion",
+  "w": 222,
+  "h": 480
+ },
+ {
+  "file": "construction-05",
+  "cat": "construction",
+  "caption": "Rendered home under construction",
+  "w": 1000,
+  "h": 462
+ },
+ {
+  "file": "construction-06",
+  "cat": "construction",
+  "caption": "Ornate brick residence in progress",
+  "w": 1000,
+  "h": 462
+ },
+ {
+  "file": "construction-07",
+  "cat": "construction",
+  "caption": "Brick and RCC frame under construction",
+  "w": 1000,
+  "h": 463
+ },
+ {
+  "file": "construction-08",
+  "cat": "construction",
+  "caption": "Brick home with ornamental pillar in progress",
+  "w": 222,
+  "h": 480
+ },
+ {
+  "file": "structural-01",
+  "cat": "structural",
+  "caption": "Reinforcement mesh for a raft foundation",
+  "w": 1000,
+  "h": 462
+ },
+ {
+  "file": "structural-02",
+  "cat": "structural",
+  "caption": "Plinth-beam reinforcement in formwork",
+  "w": 222,
+  "h": 480
+ },
+ {
+  "file": "structural-03",
+  "cat": "structural",
+  "caption": "Shuttering ready for a floor slab",
+  "w": 222,
+  "h": 480
+ },
+ {
+  "file": "structural-04",
+  "cat": "structural",
+  "caption": "Column reinforcement rising from the frame",
+  "w": 222,
+  "h": 480
+ },
+ {
+  "file": "structural-05",
+  "cat": "structural",
+  "caption": "Foundation excavation and footing",
+  "w": 1000,
+  "h": 462
+ },
+ {
+  "file": "structural-06",
+  "cat": "structural",
+  "caption": "Retaining-wall formwork",
+  "w": 222,
+  "h": 480
+ },
+ {
+  "file": "structural-07",
+  "cat": "structural",
+  "caption": "Concrete mixer on site",
+  "w": 222,
+  "h": 480
+ },
+ {
+  "file": "structural-08",
+  "cat": "structural",
+  "caption": "Total-station survey set up on site",
+  "w": 222,
+  "h": 480
+ },
+ {
+  "file": "structural-09",
+  "cat": "structural",
+  "caption": "Total-station instrument during a survey",
+  "w": 222,
   "h": 480
  },
  {
   "file": "interiors-01",
   "cat": "interiors",
-  "caption": "3D cut-away of a house with its staircase",
-  "w": 697,
-  "h": 480
- },
- {
-  "file": "3d-04",
-  "cat": "3d",
-  "caption": "Two-storey brick house with gables, night render",
-  "w": 721,
-  "h": 480
- },
- {
-  "file": "site-03",
-  "cat": "site",
-  "caption": "Brickwork with new window openings marked on site",
-  "w": 632,
-  "h": 480
- },
- {
-  "file": "plans-02",
-  "cat": "plans",
-  "caption": "Front elevation drawing",
-  "w": 593,
-  "h": 480
- },
- {
-  "file": "3d-05",
-  "cat": "3d",
-  "caption": "Modern A-frame house with a glass gable, 3D model",
-  "w": 596,
-  "h": 480
- },
- {
-  "file": "site-04",
-  "cat": "site",
-  "caption": "Patterned ceiling with wall panelling",
-  "w": 813,
-  "h": 480
- },
- {
-  "file": "3d-06",
-  "cat": "3d",
-  "caption": "Multi-storey brick building, 3D model",
-  "w": 503,
-  "h": 480
- },
- {
-  "file": "plans-03",
-  "cat": "plans",
-  "caption": "Furnished ground floor plan with room areas",
-  "w": 493,
+  "caption": "Hand-carved walnut entrance door",
+  "w": 222,
   "h": 480
  },
  {
   "file": "interiors-02",
   "cat": "interiors",
-  "caption": "L-shaped modular kitchen, 3D model",
-  "w": 662,
-  "h": 480
- },
- {
-  "file": "3d-07",
-  "cat": "3d",
-  "caption": "Brick house with a columned porch, night render",
-  "w": 759,
-  "h": 480
- },
- {
-  "file": "site-05",
-  "cat": "site",
-  "caption": "Decorative ceiling before final finishing",
-  "w": 640,
-  "h": 480
- },
- {
-  "file": "3d-08",
-  "cat": "3d",
-  "caption": "Brick and stone house with a dark roof, 3D model",
-  "w": 582,
-  "h": 480
- },
- {
-  "file": "plans-04",
-  "cat": "plans",
-  "caption": "Land survey: plot areas in Kanal and Marla",
-  "w": 851,
-  "h": 480
- },
- {
-  "file": "site-06",
-  "cat": "site",
-  "caption": "Fitted wardrobes and dressing unit",
-  "w": 1000,
-  "h": 450
- },
- {
-  "file": "3d-09",
-  "cat": "3d",
-  "caption": "Large brick residence, 3D model",
-  "w": 608,
+  "caption": "Khatamband wooden ceiling",
+  "w": 222,
   "h": 480
  },
  {
   "file": "interiors-03",
   "cat": "interiors",
-  "caption": "Living room and staircase, interior 3D view",
-  "w": 853,
-  "h": 480
- },
- {
-  "file": "site-07",
-  "cat": "site",
-  "caption": "Wall panelling and partition in progress",
-  "w": 640,
-  "h": 480
- },
- {
-  "file": "3d-10",
-  "cat": "3d",
-  "caption": "Three-storey house with ground-floor parking, 3D model",
-  "w": 646,
-  "h": 480
- },
- {
-  "file": "plans-05",
-  "cat": "plans",
-  "caption": "Elevation with floor levels and parking",
-  "w": 707,
-  "h": 480
- },
- {
-  "file": "site-08",
-  "cat": "site",
-  "caption": "Carved ceiling and wall panels",
-  "w": 360,
-  "h": 480
- },
- {
-  "file": "3d-11",
-  "cat": "3d",
-  "caption": "Brick house with timber gable details, 3D model",
-  "w": 603,
-  "h": 480
- },
- {
-  "file": "plans-06",
-  "cat": "plans",
-  "caption": "3D furnished floor plan",
-  "w": 414,
-  "h": 480
- },
- {
-  "file": "site-09",
-  "cat": "site",
-  "caption": "Kitchen cabinets with stone counter",
-  "w": 297,
-  "h": 480
- },
- {
-  "file": "3d-12",
-  "cat": "3d",
-  "caption": "Villa with arched windows and balconies, 3D model",
-  "w": 767,
+  "caption": "Curved POP ceiling with cove lighting",
+  "w": 222,
   "h": 480
  },
  {
   "file": "interiors-04",
   "cat": "interiors",
-  "caption": "3D floor cut-away showing the room layout",
-  "w": 526,
-  "h": 480
- },
- {
-  "file": "site-10",
-  "cat": "site",
-  "caption": "Brick walls and roof framing under construction",
-  "w": 649,
-  "h": 480
- },
- {
-  "file": "3d-13",
-  "cat": "3d",
-  "caption": "Brick house with green-trimmed roof, 3D model",
-  "w": 628,
-  "h": 480
- },
- {
-  "file": "plans-07",
-  "cat": "plans",
-  "caption": "Colour-coded floor plan with dimensions",
-  "w": 563,
-  "h": 480
- },
- {
-  "file": "site-11",
-  "cat": "site",
-  "caption": "Carved ceiling with cove lighting",
-  "w": 420,
-  "h": 480
- },
- {
-  "file": "3d-14",
-  "cat": "3d",
-  "caption": "Building on a hill slope with retaining walls, 3D model",
-  "w": 823,
+  "caption": "Fitted modular kitchen",
+  "w": 222,
   "h": 480
  },
  {
   "file": "interiors-05",
   "cat": "interiors",
-  "caption": "Shop interior layout, 3D view",
-  "w": 847,
-  "h": 480
- },
- {
-  "file": "site-12",
-  "cat": "site",
-  "caption": "Wooden wall panelling being fitted",
-  "w": 640,
-  "h": 480
- },
- {
-  "file": "3d-15",
-  "cat": "3d",
-  "caption": "Brick house with deep roof overhangs, 3D model",
-  "w": 682,
-  "h": 480
- },
- {
-  "file": "plans-08",
-  "cat": "plans",
-  "caption": "Furnished floor plan",
-  "w": 532,
-  "h": 480
- },
- {
-  "file": "site-13",
-  "cat": "site",
-  "caption": "Carved ceiling panel with timber surround",
-  "w": 817,
-  "h": 480
- },
- {
-  "file": "3d-16",
-  "cat": "3d",
-  "caption": "Row of brick houses, 3D model",
-  "w": 796,
-  "h": 480
- },
- {
-  "file": "plans-09",
-  "cat": "plans",
-  "caption": "Floor plan with room sizes and dimensions",
-  "w": 517,
-  "h": 480
- },
- {
-  "file": "site-14",
-  "cat": "site",
-  "caption": "Painted geometric ceiling during installation",
-  "w": 853,
-  "h": 480
- },
- {
-  "file": "3d-17",
-  "cat": "3d",
-  "caption": "Two-storey brick house, 3D model",
-  "w": 732,
+  "caption": "Tiled bathroom with mosaic finish",
+  "w": 222,
   "h": 480
  },
  {
   "file": "interiors-06",
   "cat": "interiors",
-  "caption": "Kitchen with breakfast counter, 3D view",
-  "w": 606,
-  "h": 480
- },
- {
-  "file": "site-15",
-  "cat": "site",
-  "caption": "Wall panelling around the windows",
-  "w": 640,
-  "h": 480
- },
- {
-  "file": "3d-18",
-  "cat": "3d",
-  "caption": "House stepped into a sloping site, 3D model",
-  "w": 590,
-  "h": 480
- },
- {
-  "file": "plans-10",
-  "cat": "plans",
-  "caption": "Colour floor plan with wall layout",
-  "w": 583,
-  "h": 480
- },
- {
-  "file": "site-16",
-  "cat": "site",
-  "caption": "Carved wooden ceiling",
+  "caption": "Marble bathroom with vanity unit",
   "w": 360,
   "h": 480
  },
  {
+  "file": "interiors-07",
+  "cat": "interiors",
+  "caption": "Carved walnut doors",
+  "w": 222,
+  "h": 480
+ },
+ {
+  "file": "interiors-08",
+  "cat": "interiors",
+  "caption": "Timber staircase with tiled wall",
+  "w": 222,
+  "h": 480
+ },
+ {
+  "file": "commercial-01",
+  "cat": "commercial",
+  "caption": "Commercial showroom building at dusk",
+  "w": 222,
+  "h": 480
+ },
+ {
+  "file": "commercial-02",
+  "cat": "commercial",
+  "caption": "Institutional building, completed",
+  "w": 1000,
+  "h": 463
+ },
+ {
+  "file": "commercial-03",
+  "cat": "commercial",
+  "caption": "Multi-storey commercial building",
+  "w": 222,
+  "h": 480
+ },
+ {
+  "file": "3d-12",
+  "cat": "design",
+  "caption": "Villa with arched windows — 3D elevation",
+  "w": 767,
+  "h": 480
+ },
+ {
+  "file": "3d-16",
+  "cat": "design",
+  "caption": "Row of brick houses — 3D elevation",
+  "w": 796,
+  "h": 480
+ },
+ {
+  "file": "3d-11",
+  "cat": "design",
+  "caption": "Brick house with timber gables — 3D elevation",
+  "w": 603,
+  "h": 480
+ },
+ {
+  "file": "3d-17",
+  "cat": "design",
+  "caption": "Two-storey brick house — 3D elevation",
+  "w": 732,
+  "h": 480
+ },
+ {
+  "file": "plans-03",
+  "cat": "design",
+  "caption": "Furnished floor plan with room areas",
+  "w": 493,
+  "h": 480
+ },
+ {
+  "file": "plans-07",
+  "cat": "design",
+  "caption": "Colour-coded floor plan with dimensions",
+  "w": 563,
+  "h": 480
+ },
+ {
   "file": "plans-11",
-  "cat": "plans",
+  "cat": "design",
   "caption": "Elevation drawing of a brick house",
   "w": 572,
   "h": 480
  },
  {
-  "file": "site-17",
-  "cat": "site",
-  "caption": "Carved wall panels being installed",
-  "w": 852,
+  "file": "plans-04",
+  "cat": "design",
+  "caption": "Land survey — plot areas in Kanal and Marla",
+  "w": 851,
   "h": 480
- },
- {
-  "file": "plans-12",
-  "cat": "plans",
-  "caption": "Door design detail",
-  "w": 315,
-  "h": 480
- },
- {
-  "file": "site-18",
-  "cat": "site",
-  "caption": "Decorative gable panel",
-  "w": 360,
-  "h": 480
- },
- {
-  "file": "plans-13",
-  "cat": "plans",
-  "caption": "Modular kitchen elevation",
-  "w": 421,
-  "h": 369
- },
- {
-  "file": "plans-14",
-  "cat": "plans",
-  "caption": "Section drawing with levels",
-  "w": 647,
-  "h": 384
  }
 ]

@@ -32,10 +32,12 @@ PAGE = os.path.join(HERE, 'index.html')
 
 # folder name -> (category key, button label, caption used when the file name is not a caption)
 CATS = {
-    '3d-elevations': ('3d', '3D elevations', '3D elevation'),
-    'plans-and-drawings': ('plans', 'Plans and drawings', 'Drawing'),
-    '3d-interiors': ('interiors', '3D interiors', 'Interior 3D view'),
-    'on-site': ('site', 'On site', 'On site'),
+    'completed-homes': ('completed', 'Completed projects', 'Completed project'),
+    'under-construction': ('construction', 'Under construction', 'Under construction'),
+    'structural-and-site': ('structural', 'Structural & site', 'Structural work'),
+    'interiors-and-finishing': ('interiors', 'Interiors & finishing', 'Interior finishing'),
+    'commercial': ('commercial', 'Commercial & institutional', 'Commercial project'),
+    'design-3d-2d': ('design', '3D & 2D design', 'Design'),
 }
 EXTS = ('.jpg', '.jpeg', '.png', '.webp', '.jfif', '.bmp', '.tif', '.tiff')
 

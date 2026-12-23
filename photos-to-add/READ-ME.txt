@@ -1,20 +1,31 @@
-Adding photos to the website gallery
+ADD PHOTOS TO THE RUKN WEBSITE GALLERY
+=======================================
 
-1. Put each new photo in the folder that fits it:
-     3d-elevations        3D views of buildings
-     plans-and-drawings   floor plans, elevations, sections, survey drawings
-     3d-interiors         3D views of rooms, kitchens and interiors
-     on-site              real photos from your sites
+1. Put each photo in the folder that fits it best:
 
-2. Optional: rename the photo to the caption you want under it,
-   for example "Two-storey house, Pulwama.jpg".
-   Photos still named like "IMG_1234" or "WhatsApp Image ..." get a plain caption.
+     completed-homes          - finished houses and buildings
+     under-construction       - projects being built
+     structural-and-site      - foundations, steel, slabs, surveys, machines
+     interiors-and-finishing  - ceilings, doors, kitchens, bathrooms, stairs
+     commercial               - shops, showrooms, offices, institutions
+     design-3d-2d             - 3D elevations, floor plans, drawings
 
-3. Double-click "Add photos.bat" in the website folder.
-   New photos appear first in the gallery. The originals move to "done".
+2. Use only your own genuine project photos. Please do NOT add:
+     - photos with people's faces or clients' details
+     - Aadhaar / ID cards, cheques, bank or payment screenshots
+     - government portal screenshots with client names or file numbers
+     - photos saved from the internet, catalogues or showrooms
 
-To remove a photo or change a caption: open gallery\photos.json in Notepad,
-delete or edit its entry, save, and double-click "Add photos.bat" again.
+3. Optional: rename a photo to the caption you want, for example
+   "Two-storey house, Pulwama.jpg".
 
-Only add your own work. Photos downloaded from other websites belong to
-someone else and must not go on your site.
+4. Double-click "Add photos.bat".
+   It makes web-sized copies, removes hidden photo data (such as GPS
+   location), adds the photos to the front of the gallery, and moves
+   your originals into "photos-to-add/done".
+
+5. Double-click "Publish website.bat" to put the changes online.
+   The live site (ruknconsultants.com) updates within a few minutes.
+
+To remove or re-caption a photo: open gallery/photos.json in Notepad,
+edit or delete that photo's lines, then run "Add photos.bat" again.
