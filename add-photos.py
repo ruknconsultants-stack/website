@@ -2,7 +2,8 @@
 
 How to use:
   1. Put new photos in the folders inside "photos-to-add":
-       3d-elevations, plans-and-drawings, 3d-interiors, on-site
+       completed-homes, under-construction, structural-and-site,
+       survey-levelling, interiors-and-finishing, commercial, design-3d-2d
   2. Optional: rename each photo to the caption you want,
      for example "Two-storey house, Pulwama.jpg".
   3. Double-click "Add photos.bat" (or run: python add-photos.py).
@@ -35,6 +36,7 @@ CATS = {
     'completed-homes': ('completed', 'Completed projects', 'Completed project'),
     'under-construction': ('construction', 'Under construction', 'Under construction'),
     'structural-and-site': ('structural', 'Structural & site', 'Structural work'),
+    'survey-levelling': ('survey', 'Survey & levelling', 'Site survey'),
     'interiors-and-finishing': ('interiors', 'Interiors & finishing', 'Interior finishing'),
     'commercial': ('commercial', 'Commercial & institutional', 'Commercial project'),
     'design-3d-2d': ('design', '3D & 2D design', 'Design'),

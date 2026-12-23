@@ -1,310 +1,177 @@
 [
  {
-  "file": "completed-01",
+  "file": "completed-gbp-029",
   "cat": "completed",
-  "caption": "Completed family home with landscaped garden",
-  "w": 222,
+  "caption": "Residential house nearing completion",
+  "w": 387,
   "h": 480
  },
  {
-  "file": "completed-02",
+  "file": "completed-gbp-060",
   "cat": "completed",
-  "caption": "White-rendered home with lawn",
-  "w": 222,
-  "h": 480
- },
- {
-  "file": "completed-03",
-  "cat": "completed",
-  "caption": "Traditional Kashmiri home, completed",
-  "w": 222,
-  "h": 480
- },
- {
-  "file": "completed-04",
-  "cat": "completed",
-  "caption": "Brick-and-stone home with gabled roof",
-  "w": 222,
-  "h": 480
- },
- {
-  "file": "completed-05",
-  "cat": "completed",
-  "caption": "Completed residence with garden",
+  "caption": "Multi-storey residential building",
   "w": 640,
   "h": 480
  },
  {
-  "file": "completed-06",
+  "file": "completed-gbp-036",
   "cat": "completed",
-  "caption": "Home with arched-window detailing",
-  "w": 222,
+  "caption": "Granite entrance steps",
+  "w": 270,
   "h": 480
  },
  {
-  "file": "completed-07",
-  "cat": "completed",
-  "caption": "Multi-storey family home",
-  "w": 222,
-  "h": 480
- },
- {
-  "file": "completed-08",
-  "cat": "completed",
-  "caption": "Finished home with front garden",
-  "w": 1000,
-  "h": 463
- },
- {
-  "file": "construction-01",
+  "file": "construction-gbp-076",
   "cat": "construction",
-  "caption": "Large brick residence under construction",
-  "w": 1000,
-  "h": 463
+  "caption": "Three-storey residence under construction",
+  "w": 854,
+  "h": 480
  },
  {
-  "file": "construction-02",
+  "file": "construction-gbp-056",
   "cat": "construction",
-  "caption": "Timber-gabled brick home in progress",
-  "w": 222,
+  "caption": "Brick masonry residences in progress",
+  "w": 640,
   "h": 480
  },
  {
-  "file": "construction-03",
+  "file": "construction-gbp-042",
   "cat": "construction",
-  "caption": "Terrace of gabled homes under construction",
-  "w": 222,
-  "h": 480
- },
- {
-  "file": "construction-04",
-  "cat": "construction",
-  "caption": "Brick home with corner tower, nearing completion",
-  "w": 222,
-  "h": 480
- },
- {
-  "file": "construction-05",
-  "cat": "construction",
-  "caption": "Rendered home under construction",
-  "w": 1000,
-  "h": 462
- },
- {
-  "file": "construction-06",
-  "cat": "construction",
-  "caption": "Ornate brick residence in progress",
-  "w": 1000,
-  "h": 462
- },
- {
-  "file": "construction-07",
-  "cat": "construction",
-  "caption": "Brick and RCC frame under construction",
-  "w": 1000,
-  "h": 463
- },
- {
-  "file": "construction-08",
-  "cat": "construction",
-  "caption": "Brick home with ornamental pillar in progress",
-  "w": 222,
-  "h": 480
- },
- {
-  "file": "structural-01",
-  "cat": "structural",
-  "caption": "Reinforcement mesh for a raft foundation",
-  "w": 1000,
-  "h": 462
- },
- {
-  "file": "structural-02",
-  "cat": "structural",
-  "caption": "Plinth-beam reinforcement in formwork",
-  "w": 222,
-  "h": 480
- },
- {
-  "file": "structural-03",
-  "cat": "structural",
-  "caption": "Shuttering ready for a floor slab",
-  "w": 222,
-  "h": 480
- },
- {
-  "file": "structural-04",
-  "cat": "structural",
-  "caption": "Column reinforcement rising from the frame",
-  "w": 222,
-  "h": 480
- },
- {
-  "file": "structural-05",
-  "cat": "structural",
-  "caption": "Foundation excavation and footing",
-  "w": 1000,
-  "h": 462
- },
- {
-  "file": "structural-06",
-  "cat": "structural",
-  "caption": "Retaining-wall formwork",
-  "w": 222,
-  "h": 480
- },
- {
-  "file": "structural-07",
-  "cat": "structural",
-  "caption": "Concrete mixer on site",
-  "w": 222,
-  "h": 480
- },
- {
-  "file": "structural-08",
-  "cat": "structural",
-  "caption": "Total-station survey set up on site",
-  "w": 222,
-  "h": 480
- },
- {
-  "file": "structural-09",
-  "cat": "structural",
-  "caption": "Total-station instrument during a survey",
-  "w": 222,
-  "h": 480
- },
- {
-  "file": "interiors-01",
-  "cat": "interiors",
-  "caption": "Hand-carved walnut entrance door",
-  "w": 222,
-  "h": 480
- },
- {
-  "file": "interiors-02",
-  "cat": "interiors",
-  "caption": "Khatamband wooden ceiling",
-  "w": 222,
-  "h": 480
- },
- {
-  "file": "interiors-03",
-  "cat": "interiors",
-  "caption": "Curved POP ceiling with cove lighting",
-  "w": 222,
-  "h": 480
- },
- {
-  "file": "interiors-04",
-  "cat": "interiors",
-  "caption": "Fitted modular kitchen",
-  "w": 222,
-  "h": 480
- },
- {
-  "file": "interiors-05",
-  "cat": "interiors",
-  "caption": "Tiled bathroom with mosaic finish",
-  "w": 222,
-  "h": 480
- },
- {
-  "file": "interiors-06",
-  "cat": "interiors",
-  "caption": "Marble bathroom with vanity unit",
+  "caption": "Timber roof truss over brick walls",
   "w": 360,
   "h": 480
  },
  {
-  "file": "interiors-07",
+  "file": "construction-gbp-063",
+  "cat": "construction",
+  "caption": "RCC-framed building under construction",
+  "w": 270,
+  "h": 480
+ },
+ {
+  "file": "structural-gbp-028",
+  "cat": "structural",
+  "caption": "Column reinforcement and formwork",
+  "w": 361,
+  "h": 480
+ },
+ {
+  "file": "structural-gbp-003",
+  "cat": "structural",
+  "caption": "Raft foundation and casting in progress",
+  "w": 638,
+  "h": 480
+ },
+ {
+  "file": "structural-gbp-035",
+  "cat": "structural",
+  "caption": "Roof slab reinforcement and waterproofing",
+  "w": 640,
+  "h": 480
+ },
+ {
+  "file": "survey-gbp-012",
+  "cat": "survey",
+  "caption": "DGPS land survey",
+  "w": 362,
+  "h": 480
+ },
+ {
+  "file": "survey-gbp-017",
+  "cat": "survey",
+  "caption": "GNSS survey instrument on site",
+  "w": 362,
+  "h": 480
+ },
+ {
+  "file": "survey-gbp-021",
+  "cat": "survey",
+  "caption": "Total station survey at a bridge site",
+  "w": 362,
+  "h": 480
+ },
+ {
+  "file": "interiors-gbp-045",
   "cat": "interiors",
-  "caption": "Carved walnut doors",
-  "w": 222,
+  "caption": "Granite staircase with inlay",
+  "w": 365,
   "h": 480
  },
  {
-  "file": "interiors-08",
+  "file": "interiors-gbp-048",
   "cat": "interiors",
-  "caption": "Timber staircase with tiled wall",
-  "w": 222,
+  "caption": "Stone-clad fireplace feature",
+  "w": 270,
   "h": 480
  },
  {
-  "file": "commercial-01",
+  "file": "interiors-gbp-040",
+  "cat": "interiors",
+  "caption": "Marble wall cladding",
+  "w": 360,
+  "h": 480
+ },
+ {
+  "file": "interiors-gbp-072",
+  "cat": "interiors",
+  "caption": "Marble kitchen counter",
+  "w": 216,
+  "h": 480
+ },
+ {
+  "file": "interiors-gbp-053",
+  "cat": "interiors",
+  "caption": "Interior stonework and staircase",
+  "w": 216,
+  "h": 480
+ },
+ {
+  "file": "interiors-gbp-074",
+  "cat": "interiors",
+  "caption": "Patterned tile staircase",
+  "w": 361,
+  "h": 480
+ },
+ {
+  "file": "commercial-gbp-073",
   "cat": "commercial",
-  "caption": "Commercial showroom building at dusk",
-  "w": 222,
+  "caption": "Mosque dome, institutional project",
+  "w": 360,
   "h": 480
  },
  {
-  "file": "commercial-02",
+  "file": "commercial-gbp-032",
   "cat": "commercial",
-  "caption": "Institutional building, completed",
-  "w": 1000,
-  "h": 463
+  "caption": "Landscape and plaza development",
+  "w": 640,
+  "h": 480
  },
  {
-  "file": "commercial-03",
+  "file": "commercial-gbp-044",
   "cat": "commercial",
-  "caption": "Multi-storey commercial building",
-  "w": 222,
+  "caption": "Commercial building under construction",
+  "w": 854,
   "h": 480
  },
  {
-  "file": "3d-12",
+  "file": "design-gbp-025",
   "cat": "design",
-  "caption": "Villa with arched windows — 3D elevation",
-  "w": 767,
+  "caption": "3D elevation render, residential villa",
+  "w": 599,
+  "h": 437
+ },
+ {
+  "file": "design-gbp-006",
+  "cat": "design",
+  "caption": "Sanction drawing, plans and elevations",
+  "w": 721,
   "h": 480
  },
  {
-  "file": "3d-16",
+  "file": "design-gbp-007",
   "cat": "design",
-  "caption": "Row of brick houses — 3D elevation",
-  "w": 796,
-  "h": 480
- },
- {
-  "file": "3d-11",
-  "cat": "design",
-  "caption": "Brick house with timber gables — 3D elevation",
-  "w": 603,
-  "h": 480
- },
- {
-  "file": "3d-17",
-  "cat": "design",
-  "caption": "Two-storey brick house — 3D elevation",
-  "w": 732,
-  "h": 480
- },
- {
-  "file": "plans-03",
-  "cat": "design",
-  "caption": "Furnished floor plan with room areas",
-  "w": 493,
-  "h": 480
- },
- {
-  "file": "plans-07",
-  "cat": "design",
-  "caption": "Colour-coded floor plan with dimensions",
-  "w": 563,
-  "h": 480
- },
- {
-  "file": "plans-11",
-  "cat": "design",
-  "caption": "Elevation drawing of a brick house",
-  "w": 572,
-  "h": 480
- },
- {
-  "file": "plans-04",
-  "cat": "design",
-  "caption": "Land survey — plot areas in Kanal and Marla",
-  "w": 851,
+  "caption": "Site-cum-building plan",
+  "w": 674,
   "h": 480
  }
 ]
