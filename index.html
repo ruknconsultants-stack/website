@@ -230,6 +230,11 @@ input:focus,select:focus,textarea:focus{border-color:#E58450;outline:2px solid #
 .pick .opt:hover{border-color:#4d6f90}
 .pick .opt input{width:18px;height:18px;min-height:0;margin:0;flex:none;accent-color:#E58450}
 .pick .opt:has(input:checked){border-color:#E58450;background:#E584501f}
+.learn{list-style:none;margin:clamp(28px,4vw,40px) 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,228px),1fr));gap:16px}
+.learn li{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:22px;box-shadow:var(--sh1)}
+.learn .ic{width:44px;height:44px;padding:11px;border-radius:12px;background:var(--tile);flex:none}
+.learn h3{font-size:16.5px;margin:0 0 5px}
+.learn p{margin:0;color:var(--mute);font-size:14.5px;line-height:1.5}
 @media(max-width:860px){.cgrid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){form{grid-template-columns:minmax(0,1fr)}}
 .gfind{margin-top:clamp(32px,5vw,56px)}
@@ -258,7 +263,7 @@ input:focus,select:focus,textarea:focus{border-color:#E58450;outline:2px solid #
   <div class="bar">
     <a class="brand" href="#top" aria-label="Rukn Engineering Consultants, home"><img src="assets/logo-reverse.svg" alt="Rukn Engineering Consultants Private Limited" width="129" height="50"></a>
     <nav class="scroll" aria-label="Main">
-      <a href="#services">Services</a><a href="#work">Our work</a><a href="#permission">Building permission</a><a href="#engineering">Engineering</a><a href="#process">How we work</a><a href="#book">Book a service</a><a href="#about">About</a><a href="#contact">Contact</a>
+      <a href="#services">Services</a><a href="#work">Our work</a><a href="#permission">Building permission</a><a href="#engineering">Engineering</a><a href="#process">How we work</a><a href="#book">Book a service</a><a href="#about">About</a><a href="#careers">Careers</a><a href="#contact">Contact</a>
     </nav>
     <a class="btn cu" href="tel:+918899881007"><i class="ic" data-i="call"></i><span>Call<span class="n"> 88998 81007</span></span></a>
   </div>
@@ -655,6 +660,24 @@ input:focus,select:focus,textarea:focus{border-color:#E58450;outline:2px solid #
   </div>
 </section>
 
+<section class="band alt" id="careers">
+  <div class="wrap">
+    <p class="eyebrow">Careers</p>
+    <h2>Internships &amp; training</h2>
+    <p class="lead" style="max-width:780px">We take on a small number of civil and architecture students and graduates for hands-on internships. You learn the software and the site — the way real projects are actually run — and finish with a certificate from a registered engineering firm.</p>
+    <ul class="learn">
+      <li><i class="ic" data-i="3d-views"></i><div><h3>Software</h3><p>Revit, AutoCAD and 2D/3D drafting on real building projects.</p></div></li>
+      <li><i class="ic" data-i="construction"></i><div><h3>On site</h3><p>How construction actually works, from foundation to finishing.</p></div></li>
+      <li><i class="ic" data-i="estimates-and-boq"></i><div><h3>Documentation</h3><p>Drawings, BOQ, estimates and how building permissions are filed.</p></div></li>
+      <li><i class="ic" data-i="handover"></i><div><h3>Certificate</h3><p>An internship certificate on completion of your training.</p></div></li>
+    </ul>
+    <div class="acts" style="margin-top:28px">
+      <a class="btn cu" href="https://wa.me/918899881007?text=Hello%20Rukn%20Engineering%20Consultants%2C%20I%20am%20interested%20in%20your%20internship%20program." target="_blank" rel="noopener"><i class="ic" data-i="message"></i>Apply on WhatsApp</a>
+      <a class="btn ghost" href="mailto:ruknconsultants@gmail.com?subject=Internship%20application&amp;body=Hello%2C%20I%20would%20like%20to%20apply%20for%20an%20internship.%0A%0AName%3A%20%0ACollege%20and%20degree%3A%20%0AYear%3A%20%0ASoftware%20I%20know%3A%20%0APhone%3A%20"><i class="ic" data-i="email"></i>Email your CV</a>
+    </div>
+  </div>
+</section>
+
 <section class="band dark" id="contact">
   <div class="wrap cgrid">
     <div>
@@ -705,7 +728,7 @@ input:focus,select:focus,textarea:focus{border-color:#E58450;outline:2px solid #
 <footer class="foot">
   <div class="wrap">
     <img src="assets/logo-reverse.svg" alt="Rukn Engineering Consultants Private Limited" width="145" height="56">
-    <nav aria-label="Footer"><a href="#services">Services</a><a href="#work">Our work</a><a href="#permission">Building permission</a><a href="#engineering">Engineering</a><a href="#process">How we work</a><a href="#book">Book a service</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+    <nav aria-label="Footer"><a href="#services">Services</a><a href="#work">Our work</a><a href="#permission">Building permission</a><a href="#engineering">Engineering</a><a href="#process">How we work</a><a href="#book">Book a service</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#careers">Careers</a><a href="#contact">Contact</a></nav>
     <p class="legal" style="margin:0">© 2026 Rukn Engineering Consultants Private Limited · Design, engineer, build · Pampore, Jammu &amp; Kashmir</p>
   </div>
 </footer>
