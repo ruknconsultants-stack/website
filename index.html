@@ -224,6 +224,12 @@ textarea{min-height:110px;resize:vertical}
 input::placeholder,textarea::placeholder{color:#8296A8}
 input:focus,select:focus,textarea:focus{border-color:#E58450;outline:2px solid #E5845055}
 .acts{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.pl{display:block;font-size:15px;font-weight:500;color:#DCE4EB;margin:0 0 10px}
+.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,168px),1fr));gap:10px}
+.pick .opt{display:flex;align-items:center;gap:10px;min-height:48px;padding:10px 14px;border:1px solid #3A5672;border-radius:12px;background:#10202F;color:#DCE4EB;font-size:14.5px;font-weight:500;cursor:pointer;transition:border-color .15s,background .15s}
+.pick .opt:hover{border-color:#4d6f90}
+.pick .opt input{width:18px;height:18px;min-height:0;margin:0;flex:none;accent-color:#E58450}
+.pick .opt:has(input:checked){border-color:#E58450;background:#E584501f}
 @media(max-width:860px){.cgrid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){form{grid-template-columns:minmax(0,1fr)}}
 .gfind{margin-top:clamp(32px,5vw,56px)}
@@ -252,7 +258,7 @@ input:focus,select:focus,textarea:focus{border-color:#E58450;outline:2px solid #
   <div class="bar">
     <a class="brand" href="#top" aria-label="Rukn Engineering Consultants, home"><img src="assets/logo-reverse.svg" alt="Rukn Engineering Consultants Private Limited" width="129" height="50"></a>
     <nav class="scroll" aria-label="Main">
-      <a href="#services">Services</a><a href="#work">Our work</a><a href="#permission">Building permission</a><a href="#engineering">Engineering</a><a href="#process">How we work</a><a href="#about">About</a><a href="#contact">Contact</a>
+      <a href="#services">Services</a><a href="#work">Our work</a><a href="#permission">Building permission</a><a href="#engineering">Engineering</a><a href="#process">How we work</a><a href="#book">Book a service</a><a href="#about">About</a><a href="#contact">Contact</a>
     </nav>
     <a class="btn cu" href="tel:+918899881007"><i class="ic" data-i="call"></i><span>Call<span class="n"> 88998 81007</span></span></a>
   </div>
@@ -530,6 +536,54 @@ input:focus,select:focus,textarea:focus{border-color:#E58450;outline:2px solid #
   </div>
 </section>
 
+<section class="band dark" id="book">
+  <div class="wrap cgrid">
+    <div>
+      <p class="eyebrow">Book a service</p>
+      <h2>Book a site visit or service</h2>
+      <p class="lead">Need a repair, an electrical or plumbing job, false ceiling or finishing work? Tell us what you need and where, and we will call you back to fix a time. We take site and finishing work across the Kashmir Valley.</p>
+      <ul class="cl">
+        <li><i class="ic" data-i="time"></i><span>We usually reply the same day during working hours.</span></li>
+        <li><i class="ic" data-i="engineer"></i><span>Work carried out and checked by our own team.</span></li>
+        <li><i class="ic" data-i="location"></i><span>Pulwama, Srinagar and the wider valley.</span></li>
+      </ul>
+    </div>
+    <form id="bk" class="card" novalidate>
+      <h3>Request a booking</h3>
+      <div class="full">
+        <span class="pl">What do you need? <span class="small" style="color:#8296A8;font-weight:400">(choose any)</span></span>
+        <div class="pick">
+          <label class="opt"><input type="checkbox" value="Repairs &amp; maintenance">Repairs &amp; maintenance</label>
+          <label class="opt"><input type="checkbox" value="Electrical fixtures">Electrical fixtures</label>
+          <label class="opt"><input type="checkbox" value="Plumbing">Plumbing</label>
+          <label class="opt"><input type="checkbox" value="False ceiling">False ceiling</label>
+          <label class="opt"><input type="checkbox" value="Painting">Painting</label>
+          <label class="opt"><input type="checkbox" value="Tiling &amp; flooring">Tiling &amp; flooring</label>
+          <label class="opt"><input type="checkbox" value="Waterproofing">Waterproofing</label>
+          <label class="opt"><input type="checkbox" value="Carpentry &amp; woodwork">Carpentry &amp; woodwork</label>
+          <label class="opt"><input type="checkbox" value="Aluminium &amp; glazing">Aluminium &amp; glazing</label>
+          <label class="opt"><input type="checkbox" value="Renovation">Renovation</label>
+          <label class="opt"><input type="checkbox" value="Site visit / inspection">Site visit / inspection</label>
+          <label class="opt"><input type="checkbox" value="Other">Other</label>
+        </div>
+      </div>
+      <label for="b-name">Your name<input id="b-name" name="name" autocomplete="name"></label>
+      <label for="b-phone">Phone<input id="b-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel"></label>
+      <label for="b-area" class="full">Location / area<input id="b-area" name="area" autocomplete="address-level2" placeholder="For example Frestabal, Pampore"></label>
+      <label for="b-date">Preferred date<input id="b-date" name="date" type="date"></label>
+      <label for="b-time">Preferred time<select id="b-time" name="time">
+        <option value="">Any time</option><option>Morning</option><option>Afternoon</option><option>Evening</option>
+      </select></label>
+      <label for="b-msg" class="full">Details<textarea id="b-msg" name="message" placeholder="Tell us a little about the work — for example, false ceiling for a 12 by 14 living room"></textarea></label>
+      <div class="acts full">
+        <a id="bwa" class="btn cu" href="https://wa.me/918899881007" target="_blank" rel="noopener"><i class="ic" data-i="message"></i>Book on WhatsApp</a>
+        <a id="bmail" class="btn ghost" href="mailto:ruknconsultants@gmail.com"><i class="ic" data-i="email"></i>Email instead</a>
+      </div>
+      <p class="small full" style="margin:0">WhatsApp or your email app opens with your request filled in. Nothing is sent until you press send there.</p>
+    </form>
+  </div>
+</section>
+
 <section class="band" id="process">
   <div class="wrap">
     <p class="eyebrow">How we work</p>
@@ -651,7 +705,7 @@ input:focus,select:focus,textarea:focus{border-color:#E58450;outline:2px solid #
 <footer class="foot">
   <div class="wrap">
     <img src="assets/logo-reverse.svg" alt="Rukn Engineering Consultants Private Limited" width="145" height="56">
-    <nav aria-label="Footer"><a href="#services">Services</a><a href="#work">Our work</a><a href="#permission">Building permission</a><a href="#engineering">Engineering</a><a href="#process">How we work</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+    <nav aria-label="Footer"><a href="#services">Services</a><a href="#work">Our work</a><a href="#permission">Building permission</a><a href="#engineering">Engineering</a><a href="#process">How we work</a><a href="#book">Book a service</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
     <p class="legal" style="margin:0">© 2026 Rukn Engineering Consultants Private Limited · Design, engineer, build · Pampore, Jammu &amp; Kashmir</p>
   </div>
 </footer>
@@ -760,5 +814,38 @@ window.ICONS = {
 }
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+<script>
+{
+  const $ = id => document.getElementById(id);
+  const form = $('bk');
+  if (form) {
+    const v = id => { const el = $(id); return el ? el.value.trim() : ''; };
+    const picks = () => [...form.querySelectorAll('.pick input:checked')].map(c => c.value);
+    const message = () => {
+      const lines = ['Hello Rukn Engineering Consultants, I would like to book a service.'];
+      const svc = picks();
+      if (svc.length) lines.push('Service: ' + svc.join(', '));
+      const rows = [
+        ['Name', v('b-name')], ['Phone', v('b-phone')], ['Location', v('b-area')],
+        ['Preferred date', v('b-date')], ['Preferred time', v('b-time')]
+      ].filter(r => r[1]);
+      for (const r of rows) lines.push(r[0] + ': ' + r[1]);
+      const d = v('b-msg'); if (d) lines.push('Details: ' + d);
+      return lines.join('\n');
+    };
+    const update = () => {
+      const text = message();
+      $('bwa').href = 'https://wa.me/918899881007?text=' + encodeURIComponent(text);
+      const svc = picks();
+      const subject = 'Service booking' + (svc.length ? ': ' + svc.join(', ') : '');
+      $('bmail').href = 'mailto:ruknconsultants@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(text);
+    };
+    form.addEventListener('input', update);
+    form.addEventListener('change', update);
+    form.addEventListener('submit', e => { e.preventDefault(); $('bwa').click(); });
+    update();
+  }
+}
+</script>
 </body>
 </html>
