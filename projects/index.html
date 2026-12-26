@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7LQMSX16NC"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-7LQMSX16NC');
+</script>
+<!-- Lead tracking: fire GA4 qualify_lead (key event) on WhatsApp / call / email clicks -->
+<script>
+(function(){
+  document.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if(!a) return;
+    var href = a.getAttribute('href') || '';
+    var method = null;
+    if(/(?:^https?:)?\/\/(?:wa\.me|api\.whatsapp\.com|whatsapp\.com)/i.test(href)) method = 'whatsapp';
+    else if(/^tel:/i.test(href)) method = 'call';
+    else if(/^mailto:/i.test(href)) method = 'email';
+    if(method && typeof window.gtag === 'function'){
+      try{
+        window.gtag('event','qualify_lead',{
+          method: method,
+          link_url: href,
+          cta: (a.innerText || a.textContent || '').trim().slice(0,100),
+          page_path: location.pathname
+        });
+      }catch(err){}
+    }
+  }, true);
+})();
+</script>
+<meta charset="utf-8">
+<title>Our Projects — Residential, Commercial &amp; Interiors | Rukn Engineering Consultants</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Project case studies from Rukn Engineering Consultants — residential homes, commercial buildings and interiors across Kashmir, taken from design and building permission to structure and finish.">
+<link rel="canonical" href="https://ruknconsultants.com/projects/">
+<meta name="theme-color" content="#15293B">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rukn Engineering Consultants">
+<meta property="og:url" content="https://ruknconsultants.com/projects/">
+<meta property="og:title" content="Our projects — Rukn Engineering Consultants">
+<meta property="og:description" content="Residential, commercial and interior projects across Kashmir — design, building permission, structure and construction.">
+<meta property="og:image" content="https://ruknconsultants.com/assets/og-banner.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.ico">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/assets/guide.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CollectionPage","name":"Our Projects — Rukn Engineering Consultants","url":"https://ruknconsultants.com/projects/","about":"Residential, commercial and interior engineering projects in Jammu & Kashmir","publisher":{"@type":"Organization","name":"Rukn Engineering Consultants Private Limited","url":"https://ruknconsultants.com"}}
+</script>
+</head>
+<body>
+<header class="top">
+  <div class="bar">
+    <a href="/"><img src="/assets/logo-reverse.svg" alt="Rukn Engineering Consultants" width="130" height="36"></a>
+    <a class="home" href="/#contact">Talk to us &rsaquo;</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="crumb"><a href="/">Home</a> &rsaquo; Projects</p>
+    <p class="ey">Our work</p>
+    <h1>Projects across Kashmir</h1>
+    <p>A closer look at how we take a project from the first drawing to the finished building &mdash; design, building permission, structural engineering and construction, all under one roof.</p>
+  </div>
+</section>
+
+<article>
+  <div class="wrap">
+    <p class="lead">These are real projects from our recent work in the Valley. On each one, the owner worked with a single team &mdash; so the design, the sanctioned plan, the structure and the finish all fit together.</p>
+
+    <div class="pcards">
+      <a class="pcard" href="/projects/residential-home-srinagar/">
+        <img src="/gallery/completed-20261225-235842-01-t.jpg" alt="Completed Kashmiri-style residence" width="1000" height="462" loading="lazy" decoding="async">
+        <div class="pc">
+          <p class="ey">Residential · Srinagar</p>
+          <h3>A multi-storey family home</h3>
+          <p>From 3D elevation and online building permission to the RCC structure and the finished, landscaped house.</p>
+        </div>
+      </a>
+      <a class="pcard" href="/projects/commercial-building-pampore/">
+        <img src="/gallery/commercial-20261225-235842-01-t.jpg" alt="Commercial building in Pampore" width="1000" height="462" loading="lazy" decoding="async">
+        <div class="pc">
+          <p class="ey">Commercial · Pampore</p>
+          <h3>A commercial building</h3>
+          <p>Plot survey, a plan to the commercial byelaws, structural design and site supervision on the main road.</p>
+        </div>
+      </a>
+      <a class="pcard" href="/projects/interior-false-ceiling/">
+        <img src="/gallery/interiors-20261225-235842-02-t.jpg" alt="Curved POP false-ceiling design" width="1000" height="462" loading="lazy" decoding="async">
+        <div class="pc">
+          <p class="ey">Interiors · Kashmir</p>
+          <h3>False ceiling &amp; interior finishing</h3>
+          <p>POP false-ceiling design, cove and recessed lighting, and a clean, finished interior.</p>
+        </div>
+      </a>
+    </div>
+
+    <div class="cta">
+      <h2>Start a project like these</h2>
+      <p>Tell us about your plot and what you want to build. We reply the same day during working hours.</p>
+      <div class="btns">
+        <a class="btn" href="https://wa.me/918899881007?text=Hello%20Rukn%20Engineering%20Consultants%2C%20I%20saw%20your%20projects%20and%20I%20would%20like%20to%20start%20one." target="_blank" rel="noopener">WhatsApp us</a>
+        <a class="btn ghost" href="tel:+918899881007">Call +91 88998 81007</a>
+      </div>
+    </div>
+
+    <div class="related">
+      <h2>Explore more</h2>
+      <a href="/#services">Our services &rsaquo;</a><br>
+      <a href="/#work">Photo gallery of our work &rsaquo;</a><br>
+      <a href="/guides/building-permission-jammu-kashmir/">How building permission works in J&amp;K &rsaquo;</a>
+    </div>
+  </div>
+</article>
+
+<footer class="foot">
+  <p>© 2026 Rukn Engineering Consultants Private Limited · Pampore, Jammu &amp; Kashmir<br>
+  <a href="/">ruknconsultants.com</a> · <a href="tel:+918899881007">+91 88998 81007</a></p>
+</footer>
+</body>
+</html>

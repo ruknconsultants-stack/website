@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://ruknconsultants.com/</loc><priority>1.0</priority></url>
+  <url><loc>https://ruknconsultants.com/projects/</loc><priority>0.8</priority></url>
+  <url><loc>https://ruknconsultants.com/projects/residential-home-srinagar/</loc><priority>0.7</priority></url>
+  <url><loc>https://ruknconsultants.com/projects/commercial-building-pampore/</loc><priority>0.7</priority></url>
+  <url><loc>https://ruknconsultants.com/projects/interior-false-ceiling/</loc><priority>0.7</priority></url>
   <url><loc>https://ruknconsultants.com/guides/building-permission-jammu-kashmir/</loc><priority>0.8</priority></url>
   <url><loc>https://ruknconsultants.com/guides/documents-for-building-permission/</loc><priority>0.8</priority></url>
   <url><loc>https://ruknconsultants.com/guides/building-permission-srinagar/</loc><priority>0.7</priority></url>
