@@ -9,6 +9,30 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-7LQMSX16NC');
 </script>
+<!-- Lead tracking: fire GA4 generate_lead on WhatsApp / call / email clicks -->
+<script>
+(function(){
+  document.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if(!a) return;
+    var href = a.getAttribute('href') || '';
+    var method = null;
+    if(/(?:^https?:)?\/\/(?:wa\.me|api\.whatsapp\.com|whatsapp\.com)/i.test(href)) method = 'whatsapp';
+    else if(/^tel:/i.test(href)) method = 'call';
+    else if(/^mailto:/i.test(href)) method = 'email';
+    if(method && typeof window.gtag === 'function'){
+      try{
+        window.gtag('event','generate_lead',{
+          method: method,
+          link_url: href,
+          cta: (a.innerText || a.textContent || '').trim().slice(0,100),
+          page_path: location.pathname
+        });
+      }catch(err){}
+    }
+  }, true);
+})();
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-site-verification" content="DyqmcIoSMQn6f3w209Q-S3ZKf8Q7goCWKgT7tFYcYnc" />
