@@ -9,7 +9,7 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-7LQMSX16NC');
 </script>
-<!-- Lead tracking: fire GA4 generate_lead on WhatsApp / call / email clicks -->
+<!-- Lead tracking: fire GA4 qualify_lead (key event) on WhatsApp / call / email clicks -->
 <script>
 (function(){
   document.addEventListener('click', function(e){
@@ -22,7 +22,7 @@ gtag('config', 'G-7LQMSX16NC');
     else if(/^mailto:/i.test(href)) method = 'email';
     if(method && typeof window.gtag === 'function'){
       try{
-        window.gtag('event','generate_lead',{
+        window.gtag('event','qualify_lead',{
           method: method,
           link_url: href,
           cta: (a.innerText || a.textContent || '').trim().slice(0,100),
